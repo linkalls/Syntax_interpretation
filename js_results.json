@@ -1,0 +1,9593 @@
+[
+  {
+    "sentence": "The man who is wearing a blue shirt is my brother.",
+    "tokens": [
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      }
+    ],
+    "compromise_terms": [
+      {
+        "text": "The",
+        "terms": [
+          {
+            "text": "The",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "the",
+            "index": [
+              0,
+              0
+            ],
+            "id": "the|00100000V",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "man",
+        "terms": [
+          {
+            "text": "man",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Actor",
+              "Singular"
+            ],
+            "normal": "man",
+            "index": [
+              0,
+              1
+            ],
+            "id": "man|002000018",
+            "chunk": "Noun",
+            "dirty": true,
+            "switch": "Actor|Verb"
+          }
+        ]
+      },
+      {
+        "text": "who",
+        "terms": [
+          {
+            "text": "who",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Preposition"
+            ],
+            "normal": "who",
+            "index": [
+              0,
+              2
+            ],
+            "id": "who|00300002Y",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "is",
+        "terms": [
+          {
+            "text": "is",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "Copula",
+              "Auxiliary"
+            ],
+            "normal": "is",
+            "index": [
+              0,
+              3
+            ],
+            "id": "is|00400003E",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "wearing",
+        "terms": [
+          {
+            "text": "wearing",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PresentTense",
+              "Gerund"
+            ],
+            "normal": "wearing",
+            "index": [
+              0,
+              4
+            ],
+            "id": "wearing|00500004F",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "a",
+        "terms": [
+          {
+            "text": "a",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "a",
+            "index": [
+              0,
+              5
+            ],
+            "id": "a|006000057",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "blue",
+        "terms": [
+          {
+            "text": "blue",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Adjective"
+            ],
+            "normal": "blue",
+            "index": [
+              0,
+              6
+            ],
+            "id": "blue|007000069",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "shirt",
+        "terms": [
+          {
+            "text": "shirt",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Singular"
+            ],
+            "normal": "shirt",
+            "index": [
+              0,
+              7
+            ],
+            "id": "shirt|008000072",
+            "confidence": 0.2,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "is",
+        "terms": [
+          {
+            "text": "is",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "Copula",
+              "PresentTense"
+            ],
+            "normal": "is",
+            "index": [
+              0,
+              8
+            ],
+            "id": "is|00900008H",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "my",
+        "terms": [
+          {
+            "text": "my",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Possessive",
+              "Actor"
+            ],
+            "normal": "my",
+            "index": [
+              0,
+              9
+            ],
+            "id": "my|00A000092",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "brother.",
+        "terms": [
+          {
+            "text": "brother",
+            "pre": "",
+            "post": ".",
+            "tags": [
+              "Noun",
+              "Actor",
+              "Singular"
+            ],
+            "normal": "brother",
+            "index": [
+              0,
+              10
+            ],
+            "id": "brother|00B0000A6",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sentence": "I know the place where we first met.",
+    "tokens": [
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      }
+    ],
+    "compromise_terms": [
+      {
+        "text": "I",
+        "terms": [
+          {
+            "text": "I",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Pronoun"
+            ],
+            "normal": "i",
+            "index": [
+              0,
+              0
+            ],
+            "id": "i|00C00000R",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "know",
+        "terms": [
+          {
+            "text": "know",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PresentTense",
+              "Infinitive"
+            ],
+            "normal": "know",
+            "index": [
+              0,
+              1
+            ],
+            "id": "know|00D000017",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "the",
+        "terms": [
+          {
+            "text": "the",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "the",
+            "index": [
+              0,
+              2
+            ],
+            "id": "the|00E00002L",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "place",
+        "terms": [
+          {
+            "text": "place",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Singular"
+            ],
+            "normal": "place",
+            "index": [
+              0,
+              3
+            ],
+            "id": "place|00F00003U",
+            "chunk": "Noun",
+            "dirty": true,
+            "switch": "Noun|Verb"
+          }
+        ]
+      },
+      {
+        "text": "where",
+        "terms": [
+          {
+            "text": "where",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Preposition"
+            ],
+            "normal": "where",
+            "index": [
+              0,
+              4
+            ],
+            "id": "where|00G00004D",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "we",
+        "terms": [
+          {
+            "text": "we",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Pronoun"
+            ],
+            "normal": "we",
+            "index": [
+              0,
+              5
+            ],
+            "id": "we|00H00005J",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "first",
+        "terms": [
+          {
+            "text": "first",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Value",
+              "TextValue",
+              "Ordinal"
+            ],
+            "normal": "first",
+            "index": [
+              0,
+              6
+            ],
+            "id": "first|00I00006N",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "met.",
+        "terms": [
+          {
+            "text": "met",
+            "pre": "",
+            "post": ".",
+            "tags": [
+              "Verb",
+              "PastTense"
+            ],
+            "normal": "met",
+            "index": [
+              0,
+              7
+            ],
+            "id": "met|00J00007A",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sentence": "Although it was raining, they decided to go for a walk.",
+    "tokens": [
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      }
+    ],
+    "compromise_terms": [
+      {
+        "text": "Although",
+        "terms": [
+          {
+            "text": "Although",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Conjunction"
+            ],
+            "normal": "although",
+            "index": [
+              0,
+              0
+            ],
+            "id": "although|00K00000M",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "it",
+        "terms": [
+          {
+            "text": "it",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Pronoun"
+            ],
+            "normal": "it",
+            "index": [
+              0,
+              1
+            ],
+            "id": "it|00L00001F",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "was",
+        "terms": [
+          {
+            "text": "was",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "Copula",
+              "Auxiliary"
+            ],
+            "normal": "was",
+            "index": [
+              0,
+              2
+            ],
+            "id": "was|00M00002T",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "raining,",
+        "terms": [
+          {
+            "text": "raining",
+            "pre": "",
+            "post": ", ",
+            "tags": [
+              "Verb",
+              "PresentTense",
+              "Gerund"
+            ],
+            "normal": "raining",
+            "index": [
+              0,
+              3
+            ],
+            "id": "raining|00N00003B",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "they",
+        "terms": [
+          {
+            "text": "they",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Pronoun"
+            ],
+            "normal": "they",
+            "index": [
+              0,
+              4
+            ],
+            "id": "they|00O00004M",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "decided",
+        "terms": [
+          {
+            "text": "decided",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PastTense"
+            ],
+            "normal": "decided",
+            "index": [
+              0,
+              5
+            ],
+            "id": "decided|00P00005M",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "to",
+        "terms": [
+          {
+            "text": "to",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Conjunction"
+            ],
+            "normal": "to",
+            "index": [
+              0,
+              6
+            ],
+            "id": "to|00Q00006X",
+            "dirty": true,
+            "chunk": "Verb"
+          }
+        ]
+      },
+      {
+        "text": "go",
+        "terms": [
+          {
+            "text": "go",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PresentTense",
+              "Infinitive"
+            ],
+            "normal": "go",
+            "index": [
+              0,
+              7
+            ],
+            "id": "go|00R00007D",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "for",
+        "terms": [
+          {
+            "text": "for",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Preposition"
+            ],
+            "normal": "for",
+            "index": [
+              0,
+              8
+            ],
+            "id": "for|00S00008I",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "a",
+        "terms": [
+          {
+            "text": "a",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "a",
+            "index": [
+              0,
+              9
+            ],
+            "id": "a|00T00009P",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "walk.",
+        "terms": [
+          {
+            "text": "walk",
+            "pre": "",
+            "post": ".",
+            "tags": [
+              "Noun",
+              "Singular"
+            ],
+            "normal": "walk",
+            "index": [
+              0,
+              10
+            ],
+            "id": "walk|00U0000AZ",
+            "chunk": "Noun",
+            "dirty": true,
+            "switch": "Noun|Verb"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sentence": "She said that she would come to the party.",
+    "tokens": [
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      }
+    ],
+    "compromise_terms": [
+      {
+        "text": "She",
+        "terms": [
+          {
+            "text": "She",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Pronoun"
+            ],
+            "normal": "she",
+            "index": [
+              0,
+              0
+            ],
+            "id": "she|00V00000R",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "said",
+        "terms": [
+          {
+            "text": "said",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PastTense"
+            ],
+            "normal": "said",
+            "index": [
+              0,
+              1
+            ],
+            "id": "said|00W00001Z",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "that",
+        "terms": [
+          {
+            "text": "that",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Conjunction"
+            ],
+            "normal": "that",
+            "index": [
+              0,
+              2
+            ],
+            "id": "that|00X000024",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "she",
+        "terms": [
+          {
+            "text": "she",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Pronoun"
+            ],
+            "normal": "she",
+            "index": [
+              0,
+              3
+            ],
+            "id": "she|00Y00003E",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "would",
+        "terms": [
+          {
+            "text": "would",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "Modal",
+              "Auxiliary"
+            ],
+            "normal": "would",
+            "index": [
+              0,
+              4
+            ],
+            "id": "would|00Z00004T",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "come",
+        "terms": [
+          {
+            "text": "come",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PresentTense",
+              "Infinitive"
+            ],
+            "normal": "come",
+            "index": [
+              0,
+              5
+            ],
+            "id": "come|01000005L",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "to",
+        "terms": [
+          {
+            "text": "to",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Conjunction"
+            ],
+            "normal": "to",
+            "index": [
+              0,
+              6
+            ],
+            "id": "to|01100006A",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "the",
+        "terms": [
+          {
+            "text": "the",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "the",
+            "index": [
+              0,
+              7
+            ],
+            "id": "the|012000071",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "party.",
+        "terms": [
+          {
+            "text": "party",
+            "pre": "",
+            "post": ".",
+            "tags": [
+              "Noun",
+              "Singular"
+            ],
+            "normal": "party",
+            "index": [
+              0,
+              8
+            ],
+            "id": "party|013000084",
+            "chunk": "Noun",
+            "dirty": true,
+            "switch": "Noun|Verb"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sentence": "The book which you lent me is very interesting.",
+    "tokens": [
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      }
+    ],
+    "compromise_terms": [
+      {
+        "text": "The",
+        "terms": [
+          {
+            "text": "The",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "the",
+            "index": [
+              0,
+              0
+            ],
+            "id": "the|01400000Q",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "book",
+        "terms": [
+          {
+            "text": "book",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Singular"
+            ],
+            "normal": "book",
+            "index": [
+              0,
+              1
+            ],
+            "id": "book|01500001O",
+            "chunk": "Noun",
+            "dirty": true,
+            "switch": "Noun|Verb"
+          }
+        ]
+      },
+      {
+        "text": "which",
+        "terms": [
+          {
+            "text": "which",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Preposition"
+            ],
+            "normal": "which",
+            "index": [
+              0,
+              2
+            ],
+            "id": "which|01600002Y",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "you",
+        "terms": [
+          {
+            "text": "you",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Pronoun"
+            ],
+            "normal": "you",
+            "index": [
+              0,
+              3
+            ],
+            "id": "you|01700003X",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "lent",
+        "terms": [
+          {
+            "text": "lent",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PastTense"
+            ],
+            "normal": "lent",
+            "index": [
+              0,
+              4
+            ],
+            "id": "lent|01800004T",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "me",
+        "terms": [
+          {
+            "text": "me",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Pronoun"
+            ],
+            "normal": "me",
+            "index": [
+              0,
+              5
+            ],
+            "id": "me|01900005G",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "is",
+        "terms": [
+          {
+            "text": "is",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "Copula",
+              "PresentTense"
+            ],
+            "normal": "is",
+            "index": [
+              0,
+              6
+            ],
+            "id": "is|01A00006C",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "very",
+        "terms": [
+          {
+            "text": "very",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Adverb"
+            ],
+            "normal": "very",
+            "index": [
+              0,
+              7
+            ],
+            "id": "very|01B00007H",
+            "dirty": true,
+            "chunk": "Verb"
+          }
+        ]
+      },
+      {
+        "text": "interesting.",
+        "terms": [
+          {
+            "text": "interesting",
+            "pre": "",
+            "post": ".",
+            "tags": [
+              "Adjective"
+            ],
+            "normal": "interesting",
+            "index": [
+              0,
+              8
+            ],
+            "id": "interesting|01C000089",
+            "dirty": true,
+            "switch": "Adj|Gerund",
+            "chunk": "Adjective"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sentence": "I wanted to go to the beach, but it started to rain.",
+    "tokens": [
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      }
+    ],
+    "compromise_terms": [
+      {
+        "text": "I",
+        "terms": [
+          {
+            "text": "I",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Pronoun"
+            ],
+            "normal": "i",
+            "index": [
+              0,
+              0
+            ],
+            "id": "i|01D00000Z",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "wanted",
+        "terms": [
+          {
+            "text": "wanted",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PastTense"
+            ],
+            "normal": "wanted",
+            "index": [
+              0,
+              1
+            ],
+            "id": "wanted|01E000017",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "to",
+        "terms": [
+          {
+            "text": "to",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Conjunction"
+            ],
+            "normal": "to",
+            "index": [
+              0,
+              2
+            ],
+            "id": "to|01F00002L",
+            "dirty": true,
+            "chunk": "Verb"
+          }
+        ]
+      },
+      {
+        "text": "go",
+        "terms": [
+          {
+            "text": "go",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PresentTense",
+              "Infinitive"
+            ],
+            "normal": "go",
+            "index": [
+              0,
+              3
+            ],
+            "id": "go|01G00003V",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "to",
+        "terms": [
+          {
+            "text": "to",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Conjunction"
+            ],
+            "normal": "to",
+            "index": [
+              0,
+              4
+            ],
+            "id": "to|01H00004R",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "the",
+        "terms": [
+          {
+            "text": "the",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "the",
+            "index": [
+              0,
+              5
+            ],
+            "id": "the|01I00005X",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "beach,",
+        "terms": [
+          {
+            "text": "beach",
+            "pre": "",
+            "post": ", ",
+            "tags": [
+              "Noun",
+              "Singular"
+            ],
+            "normal": "beach",
+            "index": [
+              0,
+              6
+            ],
+            "id": "beach|01J00006Y",
+            "confidence": 0.2,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "but",
+        "terms": [
+          {
+            "text": "but",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Conjunction"
+            ],
+            "normal": "but",
+            "index": [
+              0,
+              7
+            ],
+            "id": "but|01K000078",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "it",
+        "terms": [
+          {
+            "text": "it",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Pronoun"
+            ],
+            "normal": "it",
+            "index": [
+              0,
+              8
+            ],
+            "id": "it|01L000085",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "started",
+        "terms": [
+          {
+            "text": "started",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PastTense"
+            ],
+            "normal": "started",
+            "index": [
+              0,
+              9
+            ],
+            "id": "started|01M00009H",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "to",
+        "terms": [
+          {
+            "text": "to",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Conjunction"
+            ],
+            "normal": "to",
+            "index": [
+              0,
+              10
+            ],
+            "id": "to|01N0000AF",
+            "dirty": true,
+            "chunk": "Verb"
+          }
+        ]
+      },
+      {
+        "text": "rain.",
+        "terms": [
+          {
+            "text": "rain",
+            "pre": "",
+            "post": ".",
+            "tags": [
+              "Verb",
+              "PresentTense",
+              "Infinitive"
+            ],
+            "normal": "rain",
+            "index": [
+              0,
+              11
+            ],
+            "id": "rain|01O0000BZ",
+            "chunk": "Verb",
+            "dirty": true,
+            "switch": "Noun|Verb"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sentence": "You can take the bus, or you can walk.",
+    "tokens": [
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      }
+    ],
+    "compromise_terms": [
+      {
+        "text": "You",
+        "terms": [
+          {
+            "text": "You",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Pronoun"
+            ],
+            "normal": "you",
+            "index": [
+              0,
+              0
+            ],
+            "id": "you|01P00000R",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "can",
+        "terms": [
+          {
+            "text": "can",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "Modal",
+              "Auxiliary"
+            ],
+            "normal": "can",
+            "index": [
+              0,
+              1
+            ],
+            "id": "can|01Q00001K",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "take",
+        "terms": [
+          {
+            "text": "take",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PresentTense",
+              "Infinitive"
+            ],
+            "normal": "take",
+            "index": [
+              0,
+              2
+            ],
+            "id": "take|01R000025",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "the",
+        "terms": [
+          {
+            "text": "the",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "the",
+            "index": [
+              0,
+              3
+            ],
+            "id": "the|01S00003P",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "bus,",
+        "terms": [
+          {
+            "text": "bus",
+            "pre": "",
+            "post": ", ",
+            "tags": [
+              "Noun",
+              "Singular"
+            ],
+            "normal": "bus",
+            "index": [
+              0,
+              4
+            ],
+            "id": "bus|01T00004D",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "or",
+        "terms": [
+          {
+            "text": "or",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Conjunction"
+            ],
+            "normal": "or",
+            "index": [
+              0,
+              5
+            ],
+            "id": "or|01U00005Z",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "you",
+        "terms": [
+          {
+            "text": "you",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Pronoun"
+            ],
+            "normal": "you",
+            "index": [
+              0,
+              6
+            ],
+            "id": "you|01V00006J",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "can",
+        "terms": [
+          {
+            "text": "can",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "Modal",
+              "Auxiliary"
+            ],
+            "normal": "can",
+            "index": [
+              0,
+              7
+            ],
+            "id": "can|01W00007Q",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "walk.",
+        "terms": [
+          {
+            "text": "walk",
+            "pre": "",
+            "post": ".",
+            "tags": [
+              "Verb",
+              "PresentTense",
+              "Infinitive"
+            ],
+            "normal": "walk",
+            "index": [
+              0,
+              8
+            ],
+            "id": "walk|01X000087",
+            "chunk": "Verb",
+            "dirty": true,
+            "switch": "Noun|Verb"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sentence": "Walking down the street, I saw an old friend.",
+    "tokens": [
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      }
+    ],
+    "compromise_terms": [
+      {
+        "text": "Walking",
+        "terms": [
+          {
+            "text": "Walking",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PresentTense",
+              "Gerund"
+            ],
+            "normal": "walking",
+            "index": [
+              0,
+              0
+            ],
+            "id": "walking|01Y00000E",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "down",
+        "terms": [
+          {
+            "text": "down",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Preposition"
+            ],
+            "normal": "down",
+            "index": [
+              0,
+              1
+            ],
+            "id": "down|01Z00001A",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "the",
+        "terms": [
+          {
+            "text": "the",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "the",
+            "index": [
+              0,
+              2
+            ],
+            "id": "the|02000002K",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "street,",
+        "terms": [
+          {
+            "text": "street",
+            "pre": "",
+            "post": ", ",
+            "tags": [
+              "Noun",
+              "Singular"
+            ],
+            "normal": "street",
+            "index": [
+              0,
+              3
+            ],
+            "id": "street|02100003M",
+            "confidence": 0.2,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "I",
+        "terms": [
+          {
+            "text": "I",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Pronoun"
+            ],
+            "normal": "i",
+            "index": [
+              0,
+              4
+            ],
+            "id": "i|02200004C",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "saw",
+        "terms": [
+          {
+            "text": "saw",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PastTense"
+            ],
+            "normal": "saw",
+            "index": [
+              0,
+              5
+            ],
+            "id": "saw|023000056",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "an",
+        "terms": [
+          {
+            "text": "an",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "an",
+            "index": [
+              0,
+              6
+            ],
+            "id": "an|024000064",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "old",
+        "terms": [
+          {
+            "text": "old",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Adjective"
+            ],
+            "normal": "old",
+            "index": [
+              0,
+              7
+            ],
+            "id": "old|02500007K",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "friend.",
+        "terms": [
+          {
+            "text": "friend",
+            "pre": "",
+            "post": ".",
+            "tags": [
+              "Noun",
+              "Actor",
+              "Singular"
+            ],
+            "normal": "friend",
+            "index": [
+              0,
+              8
+            ],
+            "id": "friend|02600008O",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sentence": "Seen from a distance, the island looks like a turtle.",
+    "tokens": [
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      }
+    ],
+    "compromise_terms": [
+      {
+        "text": "Seen",
+        "terms": [
+          {
+            "text": "Seen",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PastTense",
+              "Participle"
+            ],
+            "normal": "seen",
+            "index": [
+              0,
+              0
+            ],
+            "id": "seen|02700000A",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "from",
+        "terms": [
+          {
+            "text": "from",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Preposition"
+            ],
+            "normal": "from",
+            "index": [
+              0,
+              1
+            ],
+            "id": "from|02800001R",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "a",
+        "terms": [
+          {
+            "text": "a",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "a",
+            "index": [
+              0,
+              2
+            ],
+            "id": "a|029000026",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "distance,",
+        "terms": [
+          {
+            "text": "distance",
+            "pre": "",
+            "post": ", ",
+            "tags": [
+              "Noun",
+              "Singular"
+            ],
+            "normal": "distance",
+            "index": [
+              0,
+              3
+            ],
+            "id": "distance|02A00003G",
+            "confidence": 0.2,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "the",
+        "terms": [
+          {
+            "text": "the",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "the",
+            "index": [
+              0,
+              4
+            ],
+            "id": "the|02B00004S",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "island",
+        "terms": [
+          {
+            "text": "island",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Singular"
+            ],
+            "normal": "island",
+            "index": [
+              0,
+              5
+            ],
+            "id": "island|02C000056",
+            "confidence": 0.2,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "looks",
+        "terms": [
+          {
+            "text": "looks",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Plural"
+            ],
+            "normal": "looks",
+            "index": [
+              0,
+              6
+            ],
+            "id": "looks|02D00006N",
+            "chunk": "Noun",
+            "dirty": true,
+            "switch": "Plural|Verb"
+          }
+        ]
+      },
+      {
+        "text": "like",
+        "terms": [
+          {
+            "text": "like",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PresentTense",
+              "Infinitive"
+            ],
+            "normal": "like",
+            "index": [
+              0,
+              7
+            ],
+            "id": "like|02E000073",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "a",
+        "terms": [
+          {
+            "text": "a",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "a",
+            "index": [
+              0,
+              8
+            ],
+            "id": "a|02F000088",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "turtle.",
+        "terms": [
+          {
+            "text": "turtle",
+            "pre": "",
+            "post": ".",
+            "tags": [
+              "Noun",
+              "Singular"
+            ],
+            "normal": "turtle",
+            "index": [
+              0,
+              9
+            ],
+            "id": "turtle|02G00009F",
+            "confidence": 0.2,
+            "chunk": "Noun"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sentence": "Having finished his homework, he went to bed.",
+    "tokens": [
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      }
+    ],
+    "compromise_terms": [
+      {
+        "text": "Having",
+        "terms": [
+          {
+            "text": "Having",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "Auxiliary"
+            ],
+            "normal": "having",
+            "index": [
+              0,
+              0
+            ],
+            "id": "having|02H00000Y",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "finished",
+        "terms": [
+          {
+            "text": "finished",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PastTense"
+            ],
+            "normal": "finished",
+            "index": [
+              0,
+              1
+            ],
+            "id": "finished|02I00001P",
+            "dirty": true,
+            "switch": "Adj|Past",
+            "chunk": "Verb"
+          }
+        ]
+      },
+      {
+        "text": "his",
+        "terms": [
+          {
+            "text": "his",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Possessive",
+              "Pronoun"
+            ],
+            "normal": "his",
+            "index": [
+              0,
+              2
+            ],
+            "id": "his|02J00002V",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "homework,",
+        "terms": [
+          {
+            "text": "homework",
+            "pre": "",
+            "post": ", ",
+            "tags": [
+              "Noun",
+              "Uncountable"
+            ],
+            "normal": "homework",
+            "index": [
+              0,
+              3
+            ],
+            "id": "homework|02K00003U",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "he",
+        "terms": [
+          {
+            "text": "he",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Pronoun"
+            ],
+            "normal": "he",
+            "index": [
+              0,
+              4
+            ],
+            "id": "he|02L00004Q",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "went",
+        "terms": [
+          {
+            "text": "went",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PastTense"
+            ],
+            "normal": "went",
+            "index": [
+              0,
+              5
+            ],
+            "id": "went|02M00005N",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "to",
+        "terms": [
+          {
+            "text": "to",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Conjunction"
+            ],
+            "normal": "to",
+            "index": [
+              0,
+              6
+            ],
+            "id": "to|02N00006H",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "bed.",
+        "terms": [
+          {
+            "text": "bed",
+            "pre": "",
+            "post": ".",
+            "tags": [
+              "Noun",
+              "Singular"
+            ],
+            "normal": "bed",
+            "index": [
+              0,
+              7
+            ],
+            "id": "bed|02O00007A",
+            "confidence": 0.1,
+            "chunk": "Noun"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sentence": "Never have I seen such a beautiful sunset.",
+    "tokens": [
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      }
+    ],
+    "compromise_terms": [
+      {
+        "text": "Never",
+        "terms": [
+          {
+            "text": "Never",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Negative"
+            ],
+            "normal": "never",
+            "index": [
+              0,
+              0
+            ],
+            "id": "never|02P00000W",
+            "dirty": true,
+            "chunk": "Verb"
+          }
+        ]
+      },
+      {
+        "text": "have",
+        "terms": [
+          {
+            "text": "have",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PresentTense",
+              "Infinitive",
+              "Imperative"
+            ],
+            "normal": "have",
+            "index": [
+              0,
+              1
+            ],
+            "id": "have|02Q00001I",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "I",
+        "terms": [
+          {
+            "text": "I",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Pronoun"
+            ],
+            "normal": "i",
+            "index": [
+              0,
+              2
+            ],
+            "id": "i|02R000028",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "seen",
+        "terms": [
+          {
+            "text": "seen",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PastTense",
+              "Participle"
+            ],
+            "normal": "seen",
+            "index": [
+              0,
+              3
+            ],
+            "id": "seen|02S000038",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "such",
+        "terms": [
+          {
+            "text": "such",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Adverb"
+            ],
+            "normal": "such",
+            "index": [
+              0,
+              4
+            ],
+            "id": "such|02T000044",
+            "dirty": true,
+            "chunk": "Verb"
+          }
+        ]
+      },
+      {
+        "text": "a",
+        "terms": [
+          {
+            "text": "a",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "a",
+            "index": [
+              0,
+              5
+            ],
+            "id": "a|02U00005G",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "beautiful",
+        "terms": [
+          {
+            "text": "beautiful",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Adjective"
+            ],
+            "normal": "beautiful",
+            "index": [
+              0,
+              6
+            ],
+            "id": "beautiful|02V00006U",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "sunset.",
+        "terms": [
+          {
+            "text": "sunset",
+            "pre": "",
+            "post": ".",
+            "tags": [
+              "Noun",
+              "Singular"
+            ],
+            "normal": "sunset",
+            "index": [
+              0,
+              7
+            ],
+            "id": "sunset|02W000073",
+            "confidence": 0.2,
+            "chunk": "Noun"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sentence": "Hardly had I arrived when the phone rang.",
+    "tokens": [
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      }
+    ],
+    "compromise_terms": [
+      {
+        "text": "Hardly",
+        "terms": [
+          {
+            "text": "Hardly",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Adverb"
+            ],
+            "normal": "hardly",
+            "index": [
+              0,
+              0
+            ],
+            "id": "hardly|02X00000D",
+            "confidence": 0.7,
+            "chunk": null
+          }
+        ]
+      },
+      {
+        "text": "had",
+        "terms": [
+          {
+            "text": "had",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Condition"
+            ],
+            "normal": "had",
+            "index": [
+              0,
+              1
+            ],
+            "id": "had|02Y00001I",
+            "chunk": null,
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "I",
+        "terms": [
+          {
+            "text": "I",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Pronoun"
+            ],
+            "normal": "i",
+            "index": [
+              0,
+              2
+            ],
+            "id": "i|02Z00002A",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "arrived",
+        "terms": [
+          {
+            "text": "arrived",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PastTense"
+            ],
+            "normal": "arrived",
+            "index": [
+              0,
+              3
+            ],
+            "id": "arrived|030000038",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "when",
+        "terms": [
+          {
+            "text": "when",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Preposition"
+            ],
+            "normal": "when",
+            "index": [
+              0,
+              4
+            ],
+            "id": "when|03100004W",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "the",
+        "terms": [
+          {
+            "text": "the",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "the",
+            "index": [
+              0,
+              5
+            ],
+            "id": "the|03200005M",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "phone",
+        "terms": [
+          {
+            "text": "phone",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Singular"
+            ],
+            "normal": "phone",
+            "index": [
+              0,
+              6
+            ],
+            "id": "phone|033000062",
+            "chunk": "Noun",
+            "dirty": true,
+            "switch": "Noun|Verb"
+          }
+        ]
+      },
+      {
+        "text": "rang.",
+        "terms": [
+          {
+            "text": "rang",
+            "pre": "",
+            "post": ".",
+            "tags": [
+              "Verb",
+              "PastTense"
+            ],
+            "normal": "rang",
+            "index": [
+              0,
+              7
+            ],
+            "id": "rang|03400007X",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sentence": "Only then did I understand what she meant.",
+    "tokens": [
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      }
+    ],
+    "compromise_terms": [
+      {
+        "text": "Only",
+        "terms": [
+          {
+            "text": "Only",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Adverb"
+            ],
+            "normal": "only",
+            "index": [
+              0,
+              0
+            ],
+            "id": "only|035000007",
+            "dirty": true,
+            "chunk": null
+          }
+        ]
+      },
+      {
+        "text": "then",
+        "terms": [
+          {
+            "text": "then",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Adverb"
+            ],
+            "normal": "then",
+            "index": [
+              0,
+              1
+            ],
+            "id": "then|03600001B",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "did",
+        "terms": [
+          {
+            "text": "did",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PastTense"
+            ],
+            "normal": "did",
+            "index": [
+              0,
+              2
+            ],
+            "id": "did|03700002R",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "I",
+        "terms": [
+          {
+            "text": "I",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Pronoun"
+            ],
+            "normal": "i",
+            "index": [
+              0,
+              3
+            ],
+            "id": "i|03800003O",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "understand",
+        "terms": [
+          {
+            "text": "understand",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PresentTense",
+              "Infinitive",
+              "Imperative"
+            ],
+            "normal": "understand",
+            "index": [
+              0,
+              4
+            ],
+            "id": "understand|03900004R",
+            "chunk": "Verb",
+            "dirty": true,
+            "switch": "Noun|Verb"
+          }
+        ]
+      },
+      {
+        "text": "what",
+        "terms": [
+          {
+            "text": "what",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Preposition"
+            ],
+            "normal": "what",
+            "index": [
+              0,
+              5
+            ],
+            "id": "what|03A000051",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "she",
+        "terms": [
+          {
+            "text": "she",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Pronoun"
+            ],
+            "normal": "she",
+            "index": [
+              0,
+              6
+            ],
+            "id": "she|03B000063",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "meant.",
+        "terms": [
+          {
+            "text": "meant",
+            "pre": "",
+            "post": ".",
+            "tags": [
+              "Verb",
+              "PastTense"
+            ],
+            "normal": "meant",
+            "index": [
+              0,
+              7
+            ],
+            "id": "meant|03C00007A",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sentence": "It was John who broke the window.",
+    "tokens": [
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      }
+    ],
+    "compromise_terms": [
+      {
+        "text": "It",
+        "terms": [
+          {
+            "text": "It",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Pronoun"
+            ],
+            "normal": "it",
+            "index": [
+              0,
+              0
+            ],
+            "id": "it|03D00000B",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "was",
+        "terms": [
+          {
+            "text": "was",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "Copula",
+              "PastTense"
+            ],
+            "normal": "was",
+            "index": [
+              0,
+              1
+            ],
+            "id": "was|03E000011",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "John",
+        "terms": [
+          {
+            "text": "John",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Singular",
+              "Person",
+              "FirstName",
+              "ProperNoun",
+              "MaleName"
+            ],
+            "normal": "john",
+            "index": [
+              0,
+              2
+            ],
+            "id": "john|03F000021",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "who",
+        "terms": [
+          {
+            "text": "who",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "who",
+            "index": [
+              0,
+              3
+            ],
+            "id": "who|03G00003X",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "broke",
+        "terms": [
+          {
+            "text": "broke",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PastTense"
+            ],
+            "normal": "broke",
+            "index": [
+              0,
+              4
+            ],
+            "id": "broke|03H00004H",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "the",
+        "terms": [
+          {
+            "text": "the",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "the",
+            "index": [
+              0,
+              5
+            ],
+            "id": "the|03I00005J",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "window.",
+        "terms": [
+          {
+            "text": "window",
+            "pre": "",
+            "post": ".",
+            "tags": [
+              "Noun",
+              "Singular"
+            ],
+            "normal": "window",
+            "index": [
+              0,
+              6
+            ],
+            "id": "window|03J00006L",
+            "confidence": 0.2,
+            "chunk": "Noun"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sentence": "It is this book that I want to read.",
+    "tokens": [
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      }
+    ],
+    "compromise_terms": [
+      {
+        "text": "It",
+        "terms": [
+          {
+            "text": "It",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Pronoun"
+            ],
+            "normal": "it",
+            "index": [
+              0,
+              0
+            ],
+            "id": "it|03K00000M",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "is",
+        "terms": [
+          {
+            "text": "is",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "Copula",
+              "PresentTense"
+            ],
+            "normal": "is",
+            "index": [
+              0,
+              1
+            ],
+            "id": "is|03L00001I",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "this",
+        "terms": [
+          {
+            "text": "this",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "this",
+            "index": [
+              0,
+              2
+            ],
+            "id": "this|03M000028",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "book",
+        "terms": [
+          {
+            "text": "book",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Singular"
+            ],
+            "normal": "book",
+            "index": [
+              0,
+              3
+            ],
+            "id": "book|03N000033",
+            "chunk": "Noun",
+            "dirty": true,
+            "switch": "Noun|Verb"
+          }
+        ]
+      },
+      {
+        "text": "that",
+        "terms": [
+          {
+            "text": "that",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "that",
+            "index": [
+              0,
+              4
+            ],
+            "id": "that|03O00004L",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "I",
+        "terms": [
+          {
+            "text": "I",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Pronoun"
+            ],
+            "normal": "i",
+            "index": [
+              0,
+              5
+            ],
+            "id": "i|03P000050",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "want",
+        "terms": [
+          {
+            "text": "want",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PresentTense",
+              "Infinitive"
+            ],
+            "normal": "want",
+            "index": [
+              0,
+              6
+            ],
+            "id": "want|03Q000066",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "to",
+        "terms": [
+          {
+            "text": "to",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Conjunction"
+            ],
+            "normal": "to",
+            "index": [
+              0,
+              7
+            ],
+            "id": "to|03R000079",
+            "dirty": true,
+            "chunk": "Verb"
+          }
+        ]
+      },
+      {
+        "text": "read.",
+        "terms": [
+          {
+            "text": "read",
+            "pre": "",
+            "post": ".",
+            "tags": [
+              "Verb",
+              "PresentTense",
+              "Infinitive"
+            ],
+            "normal": "read",
+            "index": [
+              0,
+              8
+            ],
+            "id": "read|03S00008V",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sentence": "The house is said to have been built in the 18th century.",
+    "tokens": [
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      }
+    ],
+    "compromise_terms": [
+      {
+        "text": "The",
+        "terms": [
+          {
+            "text": "The",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "the",
+            "index": [
+              0,
+              0
+            ],
+            "id": "the|03T00000Q",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "house",
+        "terms": [
+          {
+            "text": "house",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Singular"
+            ],
+            "normal": "house",
+            "index": [
+              0,
+              1
+            ],
+            "id": "house|03U00001C",
+            "chunk": "Noun",
+            "dirty": true,
+            "switch": "Noun|Verb"
+          }
+        ]
+      },
+      {
+        "text": "is",
+        "terms": [
+          {
+            "text": "is",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "Copula",
+              "Passive",
+              "Auxiliary"
+            ],
+            "normal": "is",
+            "index": [
+              0,
+              2
+            ],
+            "id": "is|03V000026",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "said",
+        "terms": [
+          {
+            "text": "said",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PastTense",
+              "Passive"
+            ],
+            "normal": "said",
+            "index": [
+              0,
+              3
+            ],
+            "id": "said|03W00003I",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "to",
+        "terms": [
+          {
+            "text": "to",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Conjunction"
+            ],
+            "normal": "to",
+            "index": [
+              0,
+              4
+            ],
+            "id": "to|03X00004I",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "have",
+        "terms": [
+          {
+            "text": "have",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "Passive",
+              "Auxiliary"
+            ],
+            "normal": "have",
+            "index": [
+              0,
+              5
+            ],
+            "id": "have|03Y000051",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "been",
+        "terms": [
+          {
+            "text": "been",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "Passive",
+              "Auxiliary"
+            ],
+            "normal": "been",
+            "index": [
+              0,
+              6
+            ],
+            "id": "been|03Z00006P",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "built",
+        "terms": [
+          {
+            "text": "built",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PastTense",
+              "Participle",
+              "Passive"
+            ],
+            "normal": "built",
+            "index": [
+              0,
+              7
+            ],
+            "id": "built|040000071",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "in",
+        "terms": [
+          {
+            "text": "in",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Preposition"
+            ],
+            "normal": "in",
+            "index": [
+              0,
+              8
+            ],
+            "id": "in|04100008O",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "the",
+        "terms": [
+          {
+            "text": "the",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "the",
+            "index": [
+              0,
+              9
+            ],
+            "id": "the|04200009U",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "18th",
+        "terms": [
+          {
+            "text": "18th",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Value",
+              "Ordinal",
+              "NumericValue"
+            ],
+            "normal": "18th",
+            "index": [
+              0,
+              10
+            ],
+            "id": "18th|0430000AO",
+            "dirty": true,
+            "confidence": 0.6,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "century.",
+        "terms": [
+          {
+            "text": "century",
+            "pre": "",
+            "post": ".",
+            "tags": [
+              "Date",
+              "Noun",
+              "Duration",
+              "Singular"
+            ],
+            "normal": "century",
+            "index": [
+              0,
+              11
+            ],
+            "id": "century|0440000BL",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sentence": "The problem was solved by the student who came from Japan.",
+    "tokens": [
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      }
+    ],
+    "compromise_terms": [
+      {
+        "text": "The",
+        "terms": [
+          {
+            "text": "The",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "the",
+            "index": [
+              0,
+              0
+            ],
+            "id": "the|04500000G",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "problem",
+        "terms": [
+          {
+            "text": "problem",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Singular"
+            ],
+            "normal": "problem",
+            "index": [
+              0,
+              1
+            ],
+            "id": "problem|04600001Q",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "was",
+        "terms": [
+          {
+            "text": "was",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "Copula",
+              "Passive",
+              "Auxiliary"
+            ],
+            "normal": "was",
+            "index": [
+              0,
+              2
+            ],
+            "id": "was|04700002I",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "solved",
+        "terms": [
+          {
+            "text": "solved",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PastTense",
+              "Passive"
+            ],
+            "normal": "solved",
+            "index": [
+              0,
+              3
+            ],
+            "id": "solved|04800003Q",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "by",
+        "terms": [
+          {
+            "text": "by",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Preposition"
+            ],
+            "normal": "by",
+            "index": [
+              0,
+              4
+            ],
+            "id": "by|049000049",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "the",
+        "terms": [
+          {
+            "text": "the",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "the",
+            "index": [
+              0,
+              5
+            ],
+            "id": "the|04A00005H",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "student",
+        "terms": [
+          {
+            "text": "student",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Singular"
+            ],
+            "normal": "student",
+            "index": [
+              0,
+              6
+            ],
+            "id": "student|04B000063",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "who",
+        "terms": [
+          {
+            "text": "who",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Preposition"
+            ],
+            "normal": "who",
+            "index": [
+              0,
+              7
+            ],
+            "id": "who|04C00007D",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "came",
+        "terms": [
+          {
+            "text": "came",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PastTense"
+            ],
+            "normal": "came",
+            "index": [
+              0,
+              8
+            ],
+            "id": "came|04D00008Z",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "from",
+        "terms": [
+          {
+            "text": "from",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Preposition"
+            ],
+            "normal": "from",
+            "index": [
+              0,
+              9
+            ],
+            "id": "from|04E00009S",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "Japan.",
+        "terms": [
+          {
+            "text": "Japan",
+            "pre": "",
+            "post": ".",
+            "tags": [
+              "Noun",
+              "Singular",
+              "Place",
+              "ProperNoun",
+              "Country"
+            ],
+            "normal": "japan",
+            "index": [
+              0,
+              10
+            ],
+            "id": "japan|04F0000AJ",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sentence": "The extremely tall man with a black hat quickly walked across the crowded street.",
+    "tokens": [
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      }
+    ],
+    "compromise_terms": [
+      {
+        "text": "The",
+        "terms": [
+          {
+            "text": "The",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "the",
+            "index": [
+              0,
+              0
+            ],
+            "id": "the|04G00000L",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "extremely",
+        "terms": [
+          {
+            "text": "extremely",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Adverb"
+            ],
+            "normal": "extremely",
+            "index": [
+              0,
+              1
+            ],
+            "id": "extremely|04H00001L",
+            "confidence": 0.7,
+            "chunk": "Adjective"
+          }
+        ]
+      },
+      {
+        "text": "tall",
+        "terms": [
+          {
+            "text": "tall",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Adjective"
+            ],
+            "normal": "tall",
+            "index": [
+              0,
+              2
+            ],
+            "id": "tall|04I00002D",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "man",
+        "terms": [
+          {
+            "text": "man",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Actor",
+              "Singular"
+            ],
+            "normal": "man",
+            "index": [
+              0,
+              3
+            ],
+            "id": "man|04J00003P",
+            "chunk": "Noun",
+            "dirty": true,
+            "switch": "Actor|Verb"
+          }
+        ]
+      },
+      {
+        "text": "with",
+        "terms": [
+          {
+            "text": "with",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Preposition"
+            ],
+            "normal": "with",
+            "index": [
+              0,
+              4
+            ],
+            "id": "with|04K000041",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "a",
+        "terms": [
+          {
+            "text": "a",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "a",
+            "index": [
+              0,
+              5
+            ],
+            "id": "a|04L000056",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "black",
+        "terms": [
+          {
+            "text": "black",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Adjective"
+            ],
+            "normal": "black",
+            "index": [
+              0,
+              6
+            ],
+            "id": "black|04M00006K",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "hat",
+        "terms": [
+          {
+            "text": "hat",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Singular"
+            ],
+            "normal": "hat",
+            "index": [
+              0,
+              7
+            ],
+            "id": "hat|04N000071",
+            "confidence": 0.2,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "quickly",
+        "terms": [
+          {
+            "text": "quickly",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Adverb"
+            ],
+            "normal": "quickly",
+            "index": [
+              0,
+              8
+            ],
+            "id": "quickly|04O00008F",
+            "confidence": 0.7,
+            "chunk": "Verb"
+          }
+        ]
+      },
+      {
+        "text": "walked",
+        "terms": [
+          {
+            "text": "walked",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PastTense"
+            ],
+            "normal": "walked",
+            "index": [
+              0,
+              9
+            ],
+            "id": "walked|04P00009P",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "across",
+        "terms": [
+          {
+            "text": "across",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Preposition"
+            ],
+            "normal": "across",
+            "index": [
+              0,
+              10
+            ],
+            "id": "across|04Q0000AZ",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "the",
+        "terms": [
+          {
+            "text": "the",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "the",
+            "index": [
+              0,
+              11
+            ],
+            "id": "the|04R0000B1",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "crowded",
+        "terms": [
+          {
+            "text": "crowded",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Adjective"
+            ],
+            "normal": "crowded",
+            "index": [
+              0,
+              12
+            ],
+            "id": "crowded|04S0000CO",
+            "dirty": true,
+            "switch": "Adj|Past",
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "street.",
+        "terms": [
+          {
+            "text": "street",
+            "pre": "",
+            "post": ".",
+            "tags": [
+              "Noun",
+              "Singular"
+            ],
+            "normal": "street",
+            "index": [
+              0,
+              13
+            ],
+            "id": "street|04T0000DO",
+            "confidence": 0.2,
+            "chunk": "Noun"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sentence": "To learn a new language is difficult.",
+    "tokens": [
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      }
+    ],
+    "compromise_terms": [
+      {
+        "text": "To",
+        "terms": [
+          {
+            "text": "To",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Conjunction"
+            ],
+            "normal": "to",
+            "index": [
+              0,
+              0
+            ],
+            "id": "to|04U000000",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "learn",
+        "terms": [
+          {
+            "text": "learn",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PresentTense",
+              "Infinitive"
+            ],
+            "normal": "learn",
+            "index": [
+              0,
+              1
+            ],
+            "id": "learn|04V000016",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "a",
+        "terms": [
+          {
+            "text": "a",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "a",
+            "index": [
+              0,
+              2
+            ],
+            "id": "a|04W00002Y",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "new",
+        "terms": [
+          {
+            "text": "new",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Adjective"
+            ],
+            "normal": "new",
+            "index": [
+              0,
+              3
+            ],
+            "id": "new|04X000033",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "language",
+        "terms": [
+          {
+            "text": "language",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Singular"
+            ],
+            "normal": "language",
+            "index": [
+              0,
+              4
+            ],
+            "id": "language|04Y000045",
+            "confidence": 0.2,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "is",
+        "terms": [
+          {
+            "text": "is",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "Copula",
+              "PresentTense"
+            ],
+            "normal": "is",
+            "index": [
+              0,
+              5
+            ],
+            "id": "is|04Z000054",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "difficult.",
+        "terms": [
+          {
+            "text": "difficult",
+            "pre": "",
+            "post": ".",
+            "tags": [
+              "Adjective"
+            ],
+            "normal": "difficult",
+            "index": [
+              0,
+              6
+            ],
+            "id": "difficult|05000006J",
+            "dirty": true,
+            "chunk": "Adjective"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sentence": "I have a lot of homework to do.",
+    "tokens": [
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      }
+    ],
+    "compromise_terms": [
+      {
+        "text": "I",
+        "terms": [
+          {
+            "text": "I",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Pronoun"
+            ],
+            "normal": "i",
+            "index": [
+              0,
+              0
+            ],
+            "id": "i|05100000R",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "have",
+        "terms": [
+          {
+            "text": "have",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PresentTense",
+              "Infinitive"
+            ],
+            "normal": "have",
+            "index": [
+              0,
+              1
+            ],
+            "id": "have|052000017",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "a",
+        "terms": [
+          {
+            "text": "a",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Adverb"
+            ],
+            "normal": "a",
+            "index": [
+              0,
+              2
+            ],
+            "id": "a|05300002B",
+            "dirty": true,
+            "chunk": "Verb"
+          }
+        ]
+      },
+      {
+        "text": "lot",
+        "terms": [
+          {
+            "text": "lot",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Adverb"
+            ],
+            "normal": "lot",
+            "index": [
+              0,
+              3
+            ],
+            "id": "lot|05400003I",
+            "dirty": true,
+            "chunk": "Verb"
+          }
+        ]
+      },
+      {
+        "text": "of",
+        "terms": [
+          {
+            "text": "of",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Preposition"
+            ],
+            "normal": "of",
+            "index": [
+              0,
+              4
+            ],
+            "id": "of|05500004M",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "homework",
+        "terms": [
+          {
+            "text": "homework",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Uncountable"
+            ],
+            "normal": "homework",
+            "index": [
+              0,
+              5
+            ],
+            "id": "homework|05600005B",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "to",
+        "terms": [
+          {
+            "text": "to",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Conjunction"
+            ],
+            "normal": "to",
+            "index": [
+              0,
+              6
+            ],
+            "id": "to|05700006A",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "do.",
+        "terms": [
+          {
+            "text": "do",
+            "pre": "",
+            "post": ".",
+            "tags": [
+              "Verb",
+              "PresentTense",
+              "Infinitive"
+            ],
+            "normal": "do",
+            "index": [
+              0,
+              7
+            ],
+            "id": "do|05800007J",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sentence": "He went to the store to buy some milk.",
+    "tokens": [
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      }
+    ],
+    "compromise_terms": [
+      {
+        "text": "He",
+        "terms": [
+          {
+            "text": "He",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Pronoun"
+            ],
+            "normal": "he",
+            "index": [
+              0,
+              0
+            ],
+            "id": "he|05900000S",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "went",
+        "terms": [
+          {
+            "text": "went",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PastTense"
+            ],
+            "normal": "went",
+            "index": [
+              0,
+              1
+            ],
+            "id": "went|05A000010",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "to",
+        "terms": [
+          {
+            "text": "to",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Conjunction"
+            ],
+            "normal": "to",
+            "index": [
+              0,
+              2
+            ],
+            "id": "to|05B000029",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "the",
+        "terms": [
+          {
+            "text": "the",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "the",
+            "index": [
+              0,
+              3
+            ],
+            "id": "the|05C00003R",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "store",
+        "terms": [
+          {
+            "text": "store",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Singular"
+            ],
+            "normal": "store",
+            "index": [
+              0,
+              4
+            ],
+            "id": "store|05D00004G",
+            "chunk": "Noun",
+            "dirty": true,
+            "switch": "Noun|Verb"
+          }
+        ]
+      },
+      {
+        "text": "to",
+        "terms": [
+          {
+            "text": "to",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Conjunction"
+            ],
+            "normal": "to",
+            "index": [
+              0,
+              5
+            ],
+            "id": "to|05E00005K",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "buy",
+        "terms": [
+          {
+            "text": "buy",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PresentTense",
+              "Infinitive"
+            ],
+            "normal": "buy",
+            "index": [
+              0,
+              6
+            ],
+            "id": "buy|05F00006K",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "some",
+        "terms": [
+          {
+            "text": "some",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "some",
+            "index": [
+              0,
+              7
+            ],
+            "id": "some|05G00007U",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "milk.",
+        "terms": [
+          {
+            "text": "milk",
+            "pre": "",
+            "post": ".",
+            "tags": [
+              "Noun",
+              "Singular"
+            ],
+            "normal": "milk",
+            "index": [
+              0,
+              8
+            ],
+            "id": "milk|05H00008J",
+            "chunk": "Noun",
+            "dirty": true,
+            "switch": "Noun|Verb"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sentence": "Reading books is my favorite hobby.",
+    "tokens": [
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      }
+    ],
+    "compromise_terms": [
+      {
+        "text": "Reading",
+        "terms": [
+          {
+            "text": "Reading",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PresentTense",
+              "Gerund"
+            ],
+            "normal": "reading",
+            "index": [
+              0,
+              0
+            ],
+            "id": "reading|05I00000C",
+            "chunk": "Verb",
+            "dirty": true,
+            "switch": "Noun|Gerund"
+          }
+        ]
+      },
+      {
+        "text": "books",
+        "terms": [
+          {
+            "text": "books",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Plural"
+            ],
+            "normal": "books",
+            "index": [
+              0,
+              1
+            ],
+            "id": "books|05J00001H",
+            "chunk": "Noun",
+            "dirty": true,
+            "switch": "Plural|Verb"
+          }
+        ]
+      },
+      {
+        "text": "is",
+        "terms": [
+          {
+            "text": "is",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "Copula",
+              "PresentTense"
+            ],
+            "normal": "is",
+            "index": [
+              0,
+              2
+            ],
+            "id": "is|05K00002B",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "my",
+        "terms": [
+          {
+            "text": "my",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Possessive"
+            ],
+            "normal": "my",
+            "index": [
+              0,
+              3
+            ],
+            "id": "my|05L000035",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "favorite",
+        "terms": [
+          {
+            "text": "favorite",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Adjective"
+            ],
+            "normal": "favorite",
+            "index": [
+              0,
+              4
+            ],
+            "id": "favorite|05M00004T",
+            "dirty": true,
+            "switch": "Adj|Noun",
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "hobby.",
+        "terms": [
+          {
+            "text": "hobby",
+            "pre": "",
+            "post": ".",
+            "tags": [
+              "Noun",
+              "Singular"
+            ],
+            "normal": "hobby",
+            "index": [
+              0,
+              5
+            ],
+            "id": "hobby|05N00005A",
+            "dirty": true,
+            "switch": "Adj|Noun",
+            "chunk": "Noun"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sentence": "He is good at playing the piano.",
+    "tokens": [
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      }
+    ],
+    "compromise_terms": [
+      {
+        "text": "He",
+        "terms": [
+          {
+            "text": "He",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Pronoun"
+            ],
+            "normal": "he",
+            "index": [
+              0,
+              0
+            ],
+            "id": "he|05O00000R",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "is",
+        "terms": [
+          {
+            "text": "is",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "Copula",
+              "PresentTense"
+            ],
+            "normal": "is",
+            "index": [
+              0,
+              1
+            ],
+            "id": "is|05P00001Q",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "good",
+        "terms": [
+          {
+            "text": "good",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Adjective"
+            ],
+            "normal": "good",
+            "index": [
+              0,
+              2
+            ],
+            "id": "good|05Q00002W",
+            "dirty": true,
+            "chunk": "Adjective"
+          }
+        ]
+      },
+      {
+        "text": "at",
+        "terms": [
+          {
+            "text": "at",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Preposition"
+            ],
+            "normal": "at",
+            "index": [
+              0,
+              3
+            ],
+            "id": "at|05R000035",
+            "dirty": true,
+            "chunk": "Verb"
+          }
+        ]
+      },
+      {
+        "text": "playing",
+        "terms": [
+          {
+            "text": "playing",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PresentTense",
+              "Gerund"
+            ],
+            "normal": "playing",
+            "index": [
+              0,
+              4
+            ],
+            "id": "playing|05S00004M",
+            "chunk": "Verb",
+            "dirty": true,
+            "switch": "Noun|Gerund"
+          }
+        ]
+      },
+      {
+        "text": "the",
+        "terms": [
+          {
+            "text": "the",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "the",
+            "index": [
+              0,
+              5
+            ],
+            "id": "the|05T00005X",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "piano.",
+        "terms": [
+          {
+            "text": "piano",
+            "pre": "",
+            "post": ".",
+            "tags": [
+              "Noun",
+              "Singular"
+            ],
+            "normal": "piano",
+            "index": [
+              0,
+              6
+            ],
+            "id": "piano|05U00006S",
+            "confidence": 0.2,
+            "chunk": "Noun"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sentence": "She likes apples, and I oranges.",
+    "tokens": [
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      }
+    ],
+    "compromise_terms": [
+      {
+        "text": "She",
+        "terms": [
+          {
+            "text": "She",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Pronoun"
+            ],
+            "normal": "she",
+            "index": [
+              0,
+              0
+            ],
+            "id": "she|05V00000A",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "likes",
+        "terms": [
+          {
+            "text": "likes",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PresentTense"
+            ],
+            "normal": "likes",
+            "index": [
+              0,
+              1
+            ],
+            "id": "likes|05W00001B",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "apples,",
+        "terms": [
+          {
+            "text": "apples",
+            "pre": "",
+            "post": ", ",
+            "tags": [
+              "Noun",
+              "Plural"
+            ],
+            "normal": "apples",
+            "index": [
+              0,
+              2
+            ],
+            "id": "apples|05X00002I",
+            "confidence": 0.1,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "and",
+        "terms": [
+          {
+            "text": "and",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Conjunction"
+            ],
+            "normal": "and",
+            "index": [
+              0,
+              3
+            ],
+            "id": "and|05Y00003Q",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "I",
+        "terms": [
+          {
+            "text": "I",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Pronoun"
+            ],
+            "normal": "i",
+            "index": [
+              0,
+              4
+            ],
+            "id": "i|05Z00004U",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "oranges.",
+        "terms": [
+          {
+            "text": "oranges",
+            "pre": "",
+            "post": ".",
+            "tags": [
+              "Verb",
+              "PresentTense"
+            ],
+            "normal": "oranges",
+            "index": [
+              0,
+              5
+            ],
+            "id": "oranges|060000053",
+            "confidence": 0.2,
+            "chunk": "Verb"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sentence": "If possible, please send me the report by tomorrow.",
+    "tokens": [
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      }
+    ],
+    "compromise_terms": [
+      {
+        "text": "If",
+        "terms": [
+          {
+            "text": "If",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Conjunction"
+            ],
+            "normal": "if",
+            "index": [
+              0,
+              0
+            ],
+            "id": "if|06100000E",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "possible,",
+        "terms": [
+          {
+            "text": "possible",
+            "pre": "",
+            "post": ", ",
+            "tags": [
+              "Adjective"
+            ],
+            "normal": "possible",
+            "index": [
+              0,
+              1
+            ],
+            "id": "possible|06200001W",
+            "dirty": true,
+            "confidence": 0.6,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "please",
+        "terms": [
+          {
+            "text": "please",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Expression"
+            ],
+            "normal": "please",
+            "index": [
+              0,
+              2
+            ],
+            "id": "please|06300002J",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "send",
+        "terms": [
+          {
+            "text": "send",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PresentTense",
+              "Infinitive"
+            ],
+            "normal": "send",
+            "index": [
+              0,
+              3
+            ],
+            "id": "send|064000030",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "me",
+        "terms": [
+          {
+            "text": "me",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Pronoun"
+            ],
+            "normal": "me",
+            "index": [
+              0,
+              4
+            ],
+            "id": "me|06500004G",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "the",
+        "terms": [
+          {
+            "text": "the",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "the",
+            "index": [
+              0,
+              5
+            ],
+            "id": "the|066000053",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "report",
+        "terms": [
+          {
+            "text": "report",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Singular"
+            ],
+            "normal": "report",
+            "index": [
+              0,
+              6
+            ],
+            "id": "report|067000060",
+            "chunk": "Noun",
+            "dirty": true,
+            "switch": "Noun|Verb"
+          }
+        ]
+      },
+      {
+        "text": "by",
+        "terms": [
+          {
+            "text": "by",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Preposition"
+            ],
+            "normal": "by",
+            "index": [
+              0,
+              7
+            ],
+            "id": "by|06800007F",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "tomorrow.",
+        "terms": [
+          {
+            "text": "tomorrow",
+            "pre": "",
+            "post": ".",
+            "tags": [
+              "Date"
+            ],
+            "normal": "tomorrow",
+            "index": [
+              0,
+              8
+            ],
+            "id": "tomorrow|069000084",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sentence": "They elected him president of the club.",
+    "tokens": [
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      }
+    ],
+    "compromise_terms": [
+      {
+        "text": "They",
+        "terms": [
+          {
+            "text": "They",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Pronoun"
+            ],
+            "normal": "they",
+            "index": [
+              0,
+              0
+            ],
+            "id": "they|06A00000U",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "elected",
+        "terms": [
+          {
+            "text": "elected",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PastTense"
+            ],
+            "normal": "elected",
+            "index": [
+              0,
+              1
+            ],
+            "id": "elected|06B00001B",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "him",
+        "terms": [
+          {
+            "text": "him",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Pronoun"
+            ],
+            "normal": "him",
+            "index": [
+              0,
+              2
+            ],
+            "id": "him|06C000021",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "president",
+        "terms": [
+          {
+            "text": "president",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Actor",
+              "Singular"
+            ],
+            "normal": "president",
+            "index": [
+              0,
+              3
+            ],
+            "id": "president|06D000033",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "of",
+        "terms": [
+          {
+            "text": "of",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Preposition"
+            ],
+            "normal": "of",
+            "index": [
+              0,
+              4
+            ],
+            "id": "of|06E00004U",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "the",
+        "terms": [
+          {
+            "text": "the",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "the",
+            "index": [
+              0,
+              5
+            ],
+            "id": "the|06F00005M",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "club.",
+        "terms": [
+          {
+            "text": "club",
+            "pre": "",
+            "post": ".",
+            "tags": [
+              "Noun",
+              "Singular"
+            ],
+            "normal": "club",
+            "index": [
+              0,
+              6
+            ],
+            "id": "club|06G00006K",
+            "chunk": "Noun",
+            "dirty": true,
+            "switch": "Noun|Verb"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sentence": "I found the book very interesting.",
+    "tokens": [
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      }
+    ],
+    "compromise_terms": [
+      {
+        "text": "I",
+        "terms": [
+          {
+            "text": "I",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Pronoun"
+            ],
+            "normal": "i",
+            "index": [
+              0,
+              0
+            ],
+            "id": "i|06H000006",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "found",
+        "terms": [
+          {
+            "text": "found",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PastTense"
+            ],
+            "normal": "found",
+            "index": [
+              0,
+              1
+            ],
+            "id": "found|06I000011",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "the",
+        "terms": [
+          {
+            "text": "the",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "the",
+            "index": [
+              0,
+              2
+            ],
+            "id": "the|06J000021",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "book",
+        "terms": [
+          {
+            "text": "book",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Singular"
+            ],
+            "normal": "book",
+            "index": [
+              0,
+              3
+            ],
+            "id": "book|06K00003Z",
+            "chunk": "Noun",
+            "dirty": true,
+            "switch": "Noun|Verb"
+          }
+        ]
+      },
+      {
+        "text": "very",
+        "terms": [
+          {
+            "text": "very",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Adverb"
+            ],
+            "normal": "very",
+            "index": [
+              0,
+              4
+            ],
+            "id": "very|06L000040",
+            "dirty": true,
+            "chunk": "Adjective"
+          }
+        ]
+      },
+      {
+        "text": "interesting.",
+        "terms": [
+          {
+            "text": "interesting",
+            "pre": "",
+            "post": ".",
+            "tags": [
+              "Adjective"
+            ],
+            "normal": "interesting",
+            "index": [
+              0,
+              5
+            ],
+            "id": "interesting|06M00005J",
+            "dirty": true,
+            "switch": "Adj|Gerund",
+            "chunk": "Noun"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sentence": "She made me happy.",
+    "tokens": [
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      }
+    ],
+    "compromise_terms": [
+      {
+        "text": "She",
+        "terms": [
+          {
+            "text": "She",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Pronoun"
+            ],
+            "normal": "she",
+            "index": [
+              0,
+              0
+            ],
+            "id": "she|06N00000F",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "made",
+        "terms": [
+          {
+            "text": "made",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PastTense"
+            ],
+            "normal": "made",
+            "index": [
+              0,
+              1
+            ],
+            "id": "made|06O00001P",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "me",
+        "terms": [
+          {
+            "text": "me",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Pronoun"
+            ],
+            "normal": "me",
+            "index": [
+              0,
+              2
+            ],
+            "id": "me|06P00002A",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "happy.",
+        "terms": [
+          {
+            "text": "happy",
+            "pre": "",
+            "post": ".",
+            "tags": [
+              "Adjective"
+            ],
+            "normal": "happy",
+            "index": [
+              0,
+              3
+            ],
+            "id": "happy|06Q00003M",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sentence": "We consider this matter important.",
+    "tokens": [
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      }
+    ],
+    "compromise_terms": [
+      {
+        "text": "We",
+        "terms": [
+          {
+            "text": "We",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Pronoun"
+            ],
+            "normal": "we",
+            "index": [
+              0,
+              0
+            ],
+            "id": "we|06R000005",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "consider",
+        "terms": [
+          {
+            "text": "consider",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PresentTense",
+              "Infinitive"
+            ],
+            "normal": "consider",
+            "index": [
+              0,
+              1
+            ],
+            "id": "consider|06S00001B",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "this",
+        "terms": [
+          {
+            "text": "this",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "this",
+            "index": [
+              0,
+              2
+            ],
+            "id": "this|06T00002T",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "matter",
+        "terms": [
+          {
+            "text": "matter",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Singular"
+            ],
+            "normal": "matter",
+            "index": [
+              0,
+              3
+            ],
+            "id": "matter|06U000036",
+            "chunk": "Noun",
+            "dirty": true,
+            "switch": "Noun|Verb"
+          }
+        ]
+      },
+      {
+        "text": "important.",
+        "terms": [
+          {
+            "text": "important",
+            "pre": "",
+            "post": ".",
+            "tags": [
+              "Adjective"
+            ],
+            "normal": "important",
+            "index": [
+              0,
+              4
+            ],
+            "id": "important|06V000040",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sentence": "He gave me a beautiful present.",
+    "tokens": [
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      }
+    ],
+    "compromise_terms": [
+      {
+        "text": "He",
+        "terms": [
+          {
+            "text": "He",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Pronoun"
+            ],
+            "normal": "he",
+            "index": [
+              0,
+              0
+            ],
+            "id": "he|06W00000T",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "gave",
+        "terms": [
+          {
+            "text": "gave",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PastTense"
+            ],
+            "normal": "gave",
+            "index": [
+              0,
+              1
+            ],
+            "id": "gave|06X00001E",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "me",
+        "terms": [
+          {
+            "text": "me",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Pronoun"
+            ],
+            "normal": "me",
+            "index": [
+              0,
+              2
+            ],
+            "id": "me|06Y000025",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "a",
+        "terms": [
+          {
+            "text": "a",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "a",
+            "index": [
+              0,
+              3
+            ],
+            "id": "a|06Z00003X",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "beautiful",
+        "terms": [
+          {
+            "text": "beautiful",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Adjective"
+            ],
+            "normal": "beautiful",
+            "index": [
+              0,
+              4
+            ],
+            "id": "beautiful|070000048",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "present.",
+        "terms": [
+          {
+            "text": "present",
+            "pre": "",
+            "post": ".",
+            "tags": [
+              "Adjective"
+            ],
+            "normal": "present",
+            "index": [
+              0,
+              5
+            ],
+            "id": "present|07100005V",
+            "dirty": true,
+            "switch": "Adj|Present",
+            "chunk": "Noun"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sentence": "She taught the children English.",
+    "tokens": [
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      }
+    ],
+    "compromise_terms": [
+      {
+        "text": "She",
+        "terms": [
+          {
+            "text": "She",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Pronoun"
+            ],
+            "normal": "she",
+            "index": [
+              0,
+              0
+            ],
+            "id": "she|07200000Q",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "taught",
+        "terms": [
+          {
+            "text": "taught",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PastTense"
+            ],
+            "normal": "taught",
+            "index": [
+              0,
+              1
+            ],
+            "id": "taught|07300001F",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "the",
+        "terms": [
+          {
+            "text": "the",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "the",
+            "index": [
+              0,
+              2
+            ],
+            "id": "the|074000022",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "children",
+        "terms": [
+          {
+            "text": "children",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Plural",
+              "Actor"
+            ],
+            "normal": "children",
+            "index": [
+              0,
+              3
+            ],
+            "id": "children|07500003G",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "English.",
+        "terms": [
+          {
+            "text": "English",
+            "pre": "",
+            "post": ".",
+            "tags": [
+              "ProperNoun",
+              "Noun"
+            ],
+            "normal": "english",
+            "index": [
+              0,
+              4
+            ],
+            "id": "english|07600004G",
+            "chunk": "Noun"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sentence": "What he said is true.",
+    "tokens": [
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      }
+    ],
+    "compromise_terms": [
+      {
+        "text": "What",
+        "terms": [
+          {
+            "text": "What",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Preposition"
+            ],
+            "normal": "what",
+            "index": [
+              0,
+              0
+            ],
+            "id": "what|07700000Y",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "he",
+        "terms": [
+          {
+            "text": "he",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Pronoun"
+            ],
+            "normal": "he",
+            "index": [
+              0,
+              1
+            ],
+            "id": "he|078000015",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "said",
+        "terms": [
+          {
+            "text": "said",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PastTense"
+            ],
+            "normal": "said",
+            "index": [
+              0,
+              2
+            ],
+            "id": "said|079000027",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "is",
+        "terms": [
+          {
+            "text": "is",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "Copula",
+              "PresentTense"
+            ],
+            "normal": "is",
+            "index": [
+              0,
+              3
+            ],
+            "id": "is|07A000035",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "true.",
+        "terms": [
+          {
+            "text": "true",
+            "pre": "",
+            "post": ".",
+            "tags": [
+              "Adjective"
+            ],
+            "normal": "true",
+            "index": [
+              0,
+              4
+            ],
+            "id": "true|07B00004T",
+            "dirty": true,
+            "chunk": "Adjective"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sentence": "I don't know whether he will come or not.",
+    "tokens": [
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      }
+    ],
+    "compromise_terms": [
+      {
+        "text": "I",
+        "terms": [
+          {
+            "text": "I",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Pronoun"
+            ],
+            "normal": "i",
+            "index": [
+              0,
+              0
+            ],
+            "id": "i|07E00000B",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "don't",
+        "terms": [
+          {
+            "text": "don't",
+            "pre": "",
+            "post": "",
+            "tags": [
+              "Verb",
+              "Auxiliary"
+            ],
+            "normal": "don't",
+            "chunk": "Verb",
+            "dirty": true,
+            "index": [
+              0,
+              1
+            ],
+            "id": "do|07C00000Z",
+            "implicit": "do",
+            "machine": "do"
+          }
+        ]
+      },
+      {
+        "text": "",
+        "terms": [
+          {
+            "text": "",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Negative"
+            ],
+            "normal": "",
+            "dirty": true,
+            "index": [
+              0,
+              2
+            ],
+            "id": "not|07D00000D",
+            "implicit": "not",
+            "machine": "not",
+            "chunk": "Verb"
+          }
+        ]
+      },
+      {
+        "text": "know",
+        "terms": [
+          {
+            "text": "know",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PresentTense",
+              "Infinitive"
+            ],
+            "normal": "know",
+            "index": [
+              0,
+              3
+            ],
+            "id": "know|07F00003G",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "whether",
+        "terms": [
+          {
+            "text": "whether",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Conjunction"
+            ],
+            "normal": "whether",
+            "index": [
+              0,
+              4
+            ],
+            "id": "whether|07G00004K",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "he",
+        "terms": [
+          {
+            "text": "he",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Pronoun"
+            ],
+            "normal": "he",
+            "index": [
+              0,
+              5
+            ],
+            "id": "he|07H00005P",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "will",
+        "terms": [
+          {
+            "text": "will",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "Modal",
+              "Auxiliary"
+            ],
+            "normal": "will",
+            "index": [
+              0,
+              6
+            ],
+            "id": "will|07I00006G",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "come",
+        "terms": [
+          {
+            "text": "come",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PresentTense",
+              "Infinitive"
+            ],
+            "normal": "come",
+            "index": [
+              0,
+              7
+            ],
+            "id": "come|07J00007B",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "or",
+        "terms": [
+          {
+            "text": "or",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Conjunction"
+            ],
+            "normal": "or",
+            "index": [
+              0,
+              8
+            ],
+            "id": "or|07K000088",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "not.",
+        "terms": [
+          {
+            "text": "not",
+            "pre": "",
+            "post": ".",
+            "tags": [
+              "Conjunction"
+            ],
+            "normal": "not",
+            "index": [
+              0,
+              9
+            ],
+            "id": "not|07L00009B",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sentence": "The problem is that we don't have enough money.",
+    "tokens": [
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      }
+    ],
+    "compromise_terms": [
+      {
+        "text": "The",
+        "terms": [
+          {
+            "text": "The",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "the",
+            "index": [
+              0,
+              0
+            ],
+            "id": "the|07O00000X",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "problem",
+        "terms": [
+          {
+            "text": "problem",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Singular"
+            ],
+            "normal": "problem",
+            "index": [
+              0,
+              1
+            ],
+            "id": "problem|07P00001Y",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "is",
+        "terms": [
+          {
+            "text": "is",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "Copula",
+              "PresentTense"
+            ],
+            "normal": "is",
+            "index": [
+              0,
+              2
+            ],
+            "id": "is|07Q00002T",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "that",
+        "terms": [
+          {
+            "text": "that",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Conjunction"
+            ],
+            "normal": "that",
+            "index": [
+              0,
+              3
+            ],
+            "id": "that|07R00003M",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "we",
+        "terms": [
+          {
+            "text": "we",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Pronoun"
+            ],
+            "normal": "we",
+            "index": [
+              0,
+              4
+            ],
+            "id": "we|07S00004L",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "don't",
+        "terms": [
+          {
+            "text": "don't",
+            "pre": "",
+            "post": "",
+            "tags": [
+              "Verb",
+              "Auxiliary"
+            ],
+            "normal": "don't",
+            "chunk": "Verb",
+            "dirty": true,
+            "index": [
+              0,
+              5
+            ],
+            "id": "do|07M00000K",
+            "implicit": "do",
+            "machine": "do"
+          }
+        ]
+      },
+      {
+        "text": "",
+        "terms": [
+          {
+            "text": "",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Negative"
+            ],
+            "normal": "",
+            "dirty": true,
+            "index": [
+              0,
+              6
+            ],
+            "id": "not|07N00000H",
+            "implicit": "not",
+            "machine": "not",
+            "chunk": "Verb"
+          }
+        ]
+      },
+      {
+        "text": "have",
+        "terms": [
+          {
+            "text": "have",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PresentTense",
+              "Infinitive"
+            ],
+            "normal": "have",
+            "index": [
+              0,
+              7
+            ],
+            "id": "have|07T00007M",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "enough",
+        "terms": [
+          {
+            "text": "enough",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Adjective"
+            ],
+            "normal": "enough",
+            "index": [
+              0,
+              8
+            ],
+            "id": "enough|07U000080",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "money.",
+        "terms": [
+          {
+            "text": "money",
+            "pre": "",
+            "post": ".",
+            "tags": [
+              "Noun",
+              "Uncountable"
+            ],
+            "normal": "money",
+            "index": [
+              0,
+              9
+            ],
+            "id": "money|07V00009T",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sentence": "Despite the fact that the company had been struggling for years, the new CEO, who had previously turned around several failing businesses, managed to increase profits by implementing a series of drastic cost-cutting measures, which were initially unpopular but ultimately successful.",
+    "tokens": [
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      }
+    ],
+    "compromise_terms": [
+      {
+        "text": "Despite",
+        "terms": [
+          {
+            "text": "Despite",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Preposition"
+            ],
+            "normal": "despite",
+            "index": [
+              0,
+              0
+            ],
+            "id": "despite|07W00000K",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "the",
+        "terms": [
+          {
+            "text": "the",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "the",
+            "index": [
+              0,
+              1
+            ],
+            "id": "the|07X00001U",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "fact",
+        "terms": [
+          {
+            "text": "fact",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Singular"
+            ],
+            "normal": "fact",
+            "index": [
+              0,
+              2
+            ],
+            "id": "fact|07Y00002H",
+            "confidence": 0.2,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "that",
+        "terms": [
+          {
+            "text": "that",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "that",
+            "index": [
+              0,
+              3
+            ],
+            "id": "that|07Z000036",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "the",
+        "terms": [
+          {
+            "text": "the",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "the",
+            "index": [
+              0,
+              4
+            ],
+            "id": "the|08000004C",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "company",
+        "terms": [
+          {
+            "text": "company",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Singular"
+            ],
+            "normal": "company",
+            "index": [
+              0,
+              5
+            ],
+            "id": "company|081000056",
+            "confidence": 0.2,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "had",
+        "terms": [
+          {
+            "text": "had",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "Auxiliary"
+            ],
+            "normal": "had",
+            "index": [
+              0,
+              6
+            ],
+            "id": "had|08200006J",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "been",
+        "terms": [
+          {
+            "text": "been",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "Auxiliary"
+            ],
+            "normal": "been",
+            "index": [
+              0,
+              7
+            ],
+            "id": "been|08300007O",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "struggling",
+        "terms": [
+          {
+            "text": "struggling",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PresentTense",
+              "Gerund"
+            ],
+            "normal": "struggling",
+            "index": [
+              0,
+              8
+            ],
+            "id": "struggling|08400008G",
+            "chunk": "Verb",
+            "dirty": true,
+            "switch": "Noun|Gerund"
+          }
+        ]
+      },
+      {
+        "text": "for",
+        "terms": [
+          {
+            "text": "for",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Preposition"
+            ],
+            "normal": "for",
+            "index": [
+              0,
+              9
+            ],
+            "id": "for|08500009G",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "years,",
+        "terms": [
+          {
+            "text": "years",
+            "pre": "",
+            "post": ", ",
+            "tags": [
+              "Date",
+              "Noun",
+              "Duration",
+              "Plural"
+            ],
+            "normal": "years",
+            "index": [
+              0,
+              10
+            ],
+            "id": "years|0860000AF",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "the",
+        "terms": [
+          {
+            "text": "the",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "the",
+            "index": [
+              0,
+              11
+            ],
+            "id": "the|0870000BM",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "new",
+        "terms": [
+          {
+            "text": "new",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Adjective"
+            ],
+            "normal": "new",
+            "index": [
+              0,
+              12
+            ],
+            "id": "new|0880000CR",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "CEO,",
+        "terms": [
+          {
+            "text": "CEO",
+            "pre": "",
+            "post": ", ",
+            "tags": [
+              "Noun",
+              "Actor",
+              "Singular"
+            ],
+            "normal": "ceo",
+            "index": [
+              0,
+              13
+            ],
+            "id": "ceo|0890000DX",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "who",
+        "terms": [
+          {
+            "text": "who",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "QuestionWord"
+            ],
+            "normal": "who",
+            "index": [
+              0,
+              14
+            ],
+            "id": "who|08A0000E3",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "had",
+        "terms": [
+          {
+            "text": "had",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "Auxiliary"
+            ],
+            "normal": "had",
+            "index": [
+              0,
+              15
+            ],
+            "id": "had|08B0000FC",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "previously",
+        "terms": [
+          {
+            "text": "previously",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Adverb"
+            ],
+            "normal": "previously",
+            "index": [
+              0,
+              16
+            ],
+            "id": "previously|08C0000G0",
+            "confidence": 0.7,
+            "chunk": "Verb"
+          }
+        ]
+      },
+      {
+        "text": "turned",
+        "terms": [
+          {
+            "text": "turned",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PastTense"
+            ],
+            "normal": "turned",
+            "index": [
+              0,
+              17
+            ],
+            "id": "turned|08D0000HM",
+            "dirty": true,
+            "switch": "Adj|Past",
+            "chunk": "Verb"
+          }
+        ]
+      },
+      {
+        "text": "around",
+        "terms": [
+          {
+            "text": "around",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Adverb"
+            ],
+            "normal": "around",
+            "index": [
+              0,
+              18
+            ],
+            "id": "around|08E0000IX",
+            "dirty": true,
+            "chunk": "Verb"
+          }
+        ]
+      },
+      {
+        "text": "several",
+        "terms": [
+          {
+            "text": "several",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "several",
+            "index": [
+              0,
+              19
+            ],
+            "id": "several|08F0000JG",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "failing",
+        "terms": [
+          {
+            "text": "failing",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Singular"
+            ],
+            "normal": "failing",
+            "index": [
+              0,
+              20
+            ],
+            "id": "failing|08G0000K9",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "businesses,",
+        "terms": [
+          {
+            "text": "businesses",
+            "pre": "",
+            "post": ", ",
+            "tags": [
+              "Noun",
+              "Plural"
+            ],
+            "normal": "businesses",
+            "index": [
+              0,
+              21
+            ],
+            "id": "businesses|08H0000LA",
+            "confidence": 0.1,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "managed",
+        "terms": [
+          {
+            "text": "managed",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PastTense"
+            ],
+            "normal": "managed",
+            "index": [
+              0,
+              22
+            ],
+            "id": "managed|08I0000MD",
+            "dirty": true,
+            "switch": "Adj|Past",
+            "chunk": "Verb"
+          }
+        ]
+      },
+      {
+        "text": "to",
+        "terms": [
+          {
+            "text": "to",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Conjunction"
+            ],
+            "normal": "to",
+            "index": [
+              0,
+              23
+            ],
+            "id": "to|08J0000N6",
+            "dirty": true,
+            "chunk": "Verb"
+          }
+        ]
+      },
+      {
+        "text": "increase",
+        "terms": [
+          {
+            "text": "increase",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PresentTense",
+              "Infinitive"
+            ],
+            "normal": "increase",
+            "index": [
+              0,
+              24
+            ],
+            "id": "increase|08K0000OP",
+            "chunk": "Verb",
+            "dirty": true,
+            "switch": "Noun|Verb"
+          }
+        ]
+      },
+      {
+        "text": "profits",
+        "terms": [
+          {
+            "text": "profits",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Plural"
+            ],
+            "normal": "profits",
+            "index": [
+              0,
+              25
+            ],
+            "id": "profits|08L0000PQ",
+            "confidence": 0.1,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "by",
+        "terms": [
+          {
+            "text": "by",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Preposition"
+            ],
+            "normal": "by",
+            "index": [
+              0,
+              26
+            ],
+            "id": "by|08M0000QV",
+            "dirty": true,
+            "chunk": "Verb"
+          }
+        ]
+      },
+      {
+        "text": "implementing",
+        "terms": [
+          {
+            "text": "implementing",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PresentTense",
+              "Gerund"
+            ],
+            "normal": "implementing",
+            "index": [
+              0,
+              27
+            ],
+            "id": "implementing|08N0000R3",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "a",
+        "terms": [
+          {
+            "text": "a",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "a",
+            "index": [
+              0,
+              28
+            ],
+            "id": "a|08O0000SB",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "series",
+        "terms": [
+          {
+            "text": "series",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Uncountable"
+            ],
+            "normal": "series",
+            "index": [
+              0,
+              29
+            ],
+            "id": "series|08P0000TB",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "of",
+        "terms": [
+          {
+            "text": "of",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Preposition"
+            ],
+            "normal": "of",
+            "index": [
+              0,
+              30
+            ],
+            "id": "of|08Q0000U0",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "drastic",
+        "terms": [
+          {
+            "text": "drastic",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Adjective"
+            ],
+            "normal": "drastic",
+            "index": [
+              0,
+              31
+            ],
+            "id": "drastic|08R0000VM",
+            "confidence": 0.7,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "cost-",
+        "terms": [
+          {
+            "text": "cost",
+            "pre": "",
+            "post": "-",
+            "tags": [
+              "Hyphenated",
+              "Adjective"
+            ],
+            "normal": "cost",
+            "index": [
+              0,
+              32
+            ],
+            "id": "cost|08S0000W4",
+            "chunk": "Noun",
+            "dirty": true,
+            "switch": "Noun|Verb"
+          }
+        ]
+      },
+      {
+        "text": "cutting",
+        "terms": [
+          {
+            "text": "cutting",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Adjective",
+              "Hyphenated"
+            ],
+            "normal": "cutting",
+            "index": [
+              0,
+              33
+            ],
+            "id": "cutting|08T0000XW",
+            "dirty": true,
+            "switch": "Adj|Gerund",
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "measures,",
+        "terms": [
+          {
+            "text": "measures",
+            "pre": "",
+            "post": ", ",
+            "tags": [
+              "Noun",
+              "Plural"
+            ],
+            "normal": "measures",
+            "index": [
+              0,
+              34
+            ],
+            "id": "measures|08U0000YX",
+            "chunk": "Noun",
+            "dirty": true,
+            "switch": "Plural|Verb"
+          }
+        ]
+      },
+      {
+        "text": "which",
+        "terms": [
+          {
+            "text": "which",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "QuestionWord"
+            ],
+            "normal": "which",
+            "index": [
+              0,
+              35
+            ],
+            "id": "which|08V0000ZK",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "were",
+        "terms": [
+          {
+            "text": "were",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "Copula",
+              "PastTense"
+            ],
+            "normal": "were",
+            "index": [
+              0,
+              36
+            ],
+            "id": "were|08W00010E",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "initially",
+        "terms": [
+          {
+            "text": "initially",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Adverb"
+            ],
+            "normal": "initially",
+            "index": [
+              0,
+              37
+            ],
+            "id": "initially|08X00011V",
+            "confidence": 0.7,
+            "chunk": "Verb"
+          }
+        ]
+      },
+      {
+        "text": "unpopular",
+        "terms": [
+          {
+            "text": "unpopular",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Adjective"
+            ],
+            "normal": "unpopular",
+            "index": [
+              0,
+              38
+            ],
+            "id": "unpopular|08Y000129",
+            "confidence": 0.7,
+            "chunk": "Adjective"
+          }
+        ]
+      },
+      {
+        "text": "but",
+        "terms": [
+          {
+            "text": "but",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Conjunction"
+            ],
+            "normal": "but",
+            "index": [
+              0,
+              39
+            ],
+            "id": "but|08Z00013G",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "ultimately",
+        "terms": [
+          {
+            "text": "ultimately",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Adverb"
+            ],
+            "normal": "ultimately",
+            "index": [
+              0,
+              40
+            ],
+            "id": "ultimately|09000014Z",
+            "dirty": true,
+            "chunk": "Adjective"
+          }
+        ]
+      },
+      {
+        "text": "successful.",
+        "terms": [
+          {
+            "text": "successful",
+            "pre": "",
+            "post": ".",
+            "tags": [
+              "Adjective"
+            ],
+            "normal": "successful",
+            "index": [
+              0,
+              41
+            ],
+            "id": "successful|09100015H",
+            "confidence": 0.7,
+            "chunk": "Noun"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sentence": "The theory of relativity, proposed by Albert Einstein in the early 20th century, completely changed our understanding of space and time, leading to numerous scientific advancements.",
+    "tokens": [
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      },
+      {
+        "pos": "",
+        "role": ""
+      }
+    ],
+    "compromise_terms": [
+      {
+        "text": "The",
+        "terms": [
+          {
+            "text": "The",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "the",
+            "index": [
+              0,
+              0
+            ],
+            "id": "the|09200000Z",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "theory",
+        "terms": [
+          {
+            "text": "theory",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Singular"
+            ],
+            "normal": "theory",
+            "index": [
+              0,
+              1
+            ],
+            "id": "theory|09300001O",
+            "chunk": "Noun",
+            "dirty": true,
+            "confidence": 0.6
+          }
+        ]
+      },
+      {
+        "text": "of",
+        "terms": [
+          {
+            "text": "of",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Preposition"
+            ],
+            "normal": "of",
+            "index": [
+              0,
+              2
+            ],
+            "id": "of|09400002T",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "relativity,",
+        "terms": [
+          {
+            "text": "relativity",
+            "pre": "",
+            "post": ", ",
+            "tags": [
+              "Noun",
+              "Singular"
+            ],
+            "normal": "relativity",
+            "index": [
+              0,
+              3
+            ],
+            "id": "relativity|09500003R",
+            "chunk": "Noun",
+            "dirty": true,
+            "confidence": 0.6
+          }
+        ]
+      },
+      {
+        "text": "proposed",
+        "terms": [
+          {
+            "text": "proposed",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PastTense"
+            ],
+            "normal": "proposed",
+            "index": [
+              0,
+              4
+            ],
+            "id": "proposed|09600004L",
+            "dirty": true,
+            "switch": "Adj|Past",
+            "chunk": "Verb"
+          }
+        ]
+      },
+      {
+        "text": "by",
+        "terms": [
+          {
+            "text": "by",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Preposition"
+            ],
+            "normal": "by",
+            "index": [
+              0,
+              5
+            ],
+            "id": "by|09700005V",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "Albert",
+        "terms": [
+          {
+            "text": "Albert",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Singular",
+              "Person",
+              "FirstName",
+              "ProperNoun",
+              "MaleName"
+            ],
+            "normal": "albert",
+            "index": [
+              0,
+              6
+            ],
+            "id": "albert|098000064",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "Einstein",
+        "terms": [
+          {
+            "text": "Einstein",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Singular",
+              "Person",
+              "ProperNoun",
+              "LastName"
+            ],
+            "normal": "einstein",
+            "index": [
+              0,
+              7
+            ],
+            "id": "einstein|09900007N",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "in",
+        "terms": [
+          {
+            "text": "in",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Preposition"
+            ],
+            "normal": "in",
+            "index": [
+              0,
+              8
+            ],
+            "id": "in|09A00008Z",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "the",
+        "terms": [
+          {
+            "text": "the",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Determiner"
+            ],
+            "normal": "the",
+            "index": [
+              0,
+              9
+            ],
+            "id": "the|09B00009W",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "early",
+        "terms": [
+          {
+            "text": "early",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Adjective"
+            ],
+            "normal": "early",
+            "index": [
+              0,
+              10
+            ],
+            "id": "early|09C0000AT",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "20th",
+        "terms": [
+          {
+            "text": "20th",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Value",
+              "Ordinal",
+              "NumericValue"
+            ],
+            "normal": "20th",
+            "index": [
+              0,
+              11
+            ],
+            "id": "20th|09D0000BF",
+            "dirty": true,
+            "confidence": 0.6,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "century,",
+        "terms": [
+          {
+            "text": "century",
+            "pre": "",
+            "post": ", ",
+            "tags": [
+              "Date",
+              "Noun",
+              "Duration",
+              "Singular"
+            ],
+            "normal": "century",
+            "index": [
+              0,
+              12
+            ],
+            "id": "century|09E0000CU",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "completely",
+        "terms": [
+          {
+            "text": "completely",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Adverb"
+            ],
+            "normal": "completely",
+            "index": [
+              0,
+              13
+            ],
+            "id": "completely|09F0000D8",
+            "confidence": 0.7,
+            "chunk": "Verb"
+          }
+        ]
+      },
+      {
+        "text": "changed",
+        "terms": [
+          {
+            "text": "changed",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PastTense"
+            ],
+            "normal": "changed",
+            "index": [
+              0,
+              14
+            ],
+            "id": "changed|09G0000EF",
+            "chunk": "Verb",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "our",
+        "terms": [
+          {
+            "text": "our",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Possessive"
+            ],
+            "normal": "our",
+            "index": [
+              0,
+              15
+            ],
+            "id": "our|09H0000FR",
+            "chunk": "Noun",
+            "dirty": true
+          }
+        ]
+      },
+      {
+        "text": "understanding",
+        "terms": [
+          {
+            "text": "understanding",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Singular"
+            ],
+            "normal": "understanding",
+            "index": [
+              0,
+              16
+            ],
+            "id": "understanding|09I0000GE",
+            "chunk": "Noun",
+            "dirty": true,
+            "switch": "Noun|Gerund"
+          }
+        ]
+      },
+      {
+        "text": "of",
+        "terms": [
+          {
+            "text": "of",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Preposition"
+            ],
+            "normal": "of",
+            "index": [
+              0,
+              17
+            ],
+            "id": "of|09J0000HX",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "space",
+        "terms": [
+          {
+            "text": "space",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Noun",
+              "Singular"
+            ],
+            "normal": "space",
+            "index": [
+              0,
+              18
+            ],
+            "id": "space|09K0000IL",
+            "confidence": 0.2,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "and",
+        "terms": [
+          {
+            "text": "and",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Conjunction"
+            ],
+            "normal": "and",
+            "index": [
+              0,
+              19
+            ],
+            "id": "and|09L0000JR",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "time,",
+        "terms": [
+          {
+            "text": "time",
+            "pre": "",
+            "post": ", ",
+            "tags": [
+              "Noun",
+              "Singular"
+            ],
+            "normal": "time",
+            "index": [
+              0,
+              20
+            ],
+            "id": "time|09M0000KU",
+            "chunk": "Noun",
+            "dirty": true,
+            "switch": "Noun|Verb"
+          }
+        ]
+      },
+      {
+        "text": "leading",
+        "terms": [
+          {
+            "text": "leading",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Verb",
+              "PresentTense",
+              "Gerund"
+            ],
+            "normal": "leading",
+            "index": [
+              0,
+              21
+            ],
+            "id": "leading|09N0000LU",
+            "dirty": true,
+            "switch": "Adj|Gerund",
+            "chunk": "Verb"
+          }
+        ]
+      },
+      {
+        "text": "to",
+        "terms": [
+          {
+            "text": "to",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Conjunction"
+            ],
+            "normal": "to",
+            "index": [
+              0,
+              22
+            ],
+            "id": "to|09O0000MW",
+            "dirty": true,
+            "chunk": "Pivot"
+          }
+        ]
+      },
+      {
+        "text": "numerous",
+        "terms": [
+          {
+            "text": "numerous",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Adjective"
+            ],
+            "normal": "numerous",
+            "index": [
+              0,
+              23
+            ],
+            "id": "numerous|09P0000NC",
+            "confidence": 0.7,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "scientific",
+        "terms": [
+          {
+            "text": "scientific",
+            "pre": "",
+            "post": " ",
+            "tags": [
+              "Adjective"
+            ],
+            "normal": "scientific",
+            "index": [
+              0,
+              24
+            ],
+            "id": "scientific|09Q0000O8",
+            "dirty": true,
+            "chunk": "Noun"
+          }
+        ]
+      },
+      {
+        "text": "advancements.",
+        "terms": [
+          {
+            "text": "advancements",
+            "pre": "",
+            "post": ".",
+            "tags": [
+              "Noun",
+              "Plural"
+            ],
+            "normal": "advancements",
+            "index": [
+              0,
+              25
+            ],
+            "id": "advancements|09R0000PJ",
+            "confidence": 0.2,
+            "chunk": "Noun"
+          }
+        ]
+      }
+    ]
+  }
+]
