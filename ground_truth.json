@@ -1,0 +1,4248 @@
+[
+  {
+    "sentence": "The man who is wearing a blue shirt is my brother.",
+    "svoc_str": "The(M) man(S) who(S) is(V) wearing(V) a(M) blue(M) shirt(O) is(V) my(M) brother(C) .",
+    "tokens": [
+      {
+        "text": "The",
+        "lemma": "the",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "man",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "man",
+        "lemma": "man",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "nsubj",
+        "head_text": "is",
+        "head_pos": "AUX",
+        "role": "S"
+      },
+      {
+        "text": "who",
+        "lemma": "who",
+        "pos": "PRON",
+        "tag": "WP",
+        "dep": "nsubj",
+        "head_text": "wearing",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "is",
+        "lemma": "be",
+        "pos": "AUX",
+        "tag": "VBZ",
+        "dep": "aux",
+        "head_text": "wearing",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "wearing",
+        "lemma": "wear",
+        "pos": "VERB",
+        "tag": "VBG",
+        "dep": "relcl",
+        "head_text": "man",
+        "head_pos": "NOUN",
+        "role": "V"
+      },
+      {
+        "text": "a",
+        "lemma": "a",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "shirt",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "blue",
+        "lemma": "blue",
+        "pos": "ADJ",
+        "tag": "JJ",
+        "dep": "amod",
+        "head_text": "shirt",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "shirt",
+        "lemma": "shirt",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "dobj",
+        "head_text": "wearing",
+        "head_pos": "VERB",
+        "role": "O"
+      },
+      {
+        "text": "is",
+        "lemma": "be",
+        "pos": "AUX",
+        "tag": "VBZ",
+        "dep": "ROOT",
+        "head_text": "is",
+        "head_pos": "AUX",
+        "role": "V"
+      },
+      {
+        "text": "my",
+        "lemma": "my",
+        "pos": "PRON",
+        "tag": "PRP$",
+        "dep": "poss",
+        "head_text": "brother",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "brother",
+        "lemma": "brother",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "attr",
+        "head_text": "is",
+        "head_pos": "AUX",
+        "role": "C"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "pos": "PUNCT",
+        "tag": ".",
+        "dep": "punct",
+        "head_text": "is",
+        "head_pos": "AUX",
+        "role": ""
+      }
+    ]
+  },
+  {
+    "sentence": "I know the place where we first met.",
+    "svoc_str": "I(S) know(V) the(M) place(O) where(M) we(S) first(M) met(V) .",
+    "tokens": [
+      {
+        "text": "I",
+        "lemma": "I",
+        "pos": "PRON",
+        "tag": "PRP",
+        "dep": "nsubj",
+        "head_text": "know",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "know",
+        "lemma": "know",
+        "pos": "VERB",
+        "tag": "VBP",
+        "dep": "ROOT",
+        "head_text": "know",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "the",
+        "lemma": "the",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "place",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "place",
+        "lemma": "place",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "dobj",
+        "head_text": "know",
+        "head_pos": "VERB",
+        "role": "O"
+      },
+      {
+        "text": "where",
+        "lemma": "where",
+        "pos": "SCONJ",
+        "tag": "WRB",
+        "dep": "advmod",
+        "head_text": "met",
+        "head_pos": "VERB",
+        "role": "M"
+      },
+      {
+        "text": "we",
+        "lemma": "we",
+        "pos": "PRON",
+        "tag": "PRP",
+        "dep": "nsubj",
+        "head_text": "met",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "first",
+        "lemma": "first",
+        "pos": "ADV",
+        "tag": "RB",
+        "dep": "advmod",
+        "head_text": "met",
+        "head_pos": "VERB",
+        "role": "M"
+      },
+      {
+        "text": "met",
+        "lemma": "meet",
+        "pos": "VERB",
+        "tag": "VBD",
+        "dep": "relcl",
+        "head_text": "place",
+        "head_pos": "NOUN",
+        "role": "V"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "pos": "PUNCT",
+        "tag": ".",
+        "dep": "punct",
+        "head_text": "know",
+        "head_pos": "VERB",
+        "role": ""
+      }
+    ]
+  },
+  {
+    "sentence": "Although it was raining, they decided to go for a walk.",
+    "svoc_str": "Although(M) it(S) was(V) raining(V) , they(S) decided(V) to go(V) for(M) a(M) walk(O) .",
+    "tokens": [
+      {
+        "text": "Although",
+        "lemma": "although",
+        "pos": "SCONJ",
+        "tag": "IN",
+        "dep": "mark",
+        "head_text": "raining",
+        "head_pos": "VERB",
+        "role": "M"
+      },
+      {
+        "text": "it",
+        "lemma": "it",
+        "pos": "PRON",
+        "tag": "PRP",
+        "dep": "nsubj",
+        "head_text": "raining",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "was",
+        "lemma": "be",
+        "pos": "AUX",
+        "tag": "VBD",
+        "dep": "aux",
+        "head_text": "raining",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "raining",
+        "lemma": "rain",
+        "pos": "VERB",
+        "tag": "VBG",
+        "dep": "advcl",
+        "head_text": "decided",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": ",",
+        "lemma": ",",
+        "pos": "PUNCT",
+        "tag": ",",
+        "dep": "punct",
+        "head_text": "decided",
+        "head_pos": "VERB",
+        "role": ""
+      },
+      {
+        "text": "they",
+        "lemma": "they",
+        "pos": "PRON",
+        "tag": "PRP",
+        "dep": "nsubj",
+        "head_text": "decided",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "decided",
+        "lemma": "decide",
+        "pos": "VERB",
+        "tag": "VBD",
+        "dep": "ROOT",
+        "head_text": "decided",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "to",
+        "lemma": "to",
+        "pos": "PART",
+        "tag": "TO",
+        "dep": "aux",
+        "head_text": "go",
+        "head_pos": "VERB",
+        "role": ""
+      },
+      {
+        "text": "go",
+        "lemma": "go",
+        "pos": "VERB",
+        "tag": "VB",
+        "dep": "xcomp",
+        "head_text": "decided",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "for",
+        "lemma": "for",
+        "pos": "ADP",
+        "tag": "IN",
+        "dep": "prep",
+        "head_text": "go",
+        "head_pos": "VERB",
+        "role": "M"
+      },
+      {
+        "text": "a",
+        "lemma": "a",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "walk",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "walk",
+        "lemma": "walk",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "pobj",
+        "head_text": "for",
+        "head_pos": "ADP",
+        "role": "O"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "pos": "PUNCT",
+        "tag": ".",
+        "dep": "punct",
+        "head_text": "decided",
+        "head_pos": "VERB",
+        "role": ""
+      }
+    ]
+  },
+  {
+    "sentence": "She said that she would come to the party.",
+    "svoc_str": "She(S) said(V) that(M) she(S) would(V) come(V) to(M) the(M) party(O) .",
+    "tokens": [
+      {
+        "text": "She",
+        "lemma": "she",
+        "pos": "PRON",
+        "tag": "PRP",
+        "dep": "nsubj",
+        "head_text": "said",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "said",
+        "lemma": "say",
+        "pos": "VERB",
+        "tag": "VBD",
+        "dep": "ROOT",
+        "head_text": "said",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "that",
+        "lemma": "that",
+        "pos": "SCONJ",
+        "tag": "IN",
+        "dep": "mark",
+        "head_text": "come",
+        "head_pos": "VERB",
+        "role": "M"
+      },
+      {
+        "text": "she",
+        "lemma": "she",
+        "pos": "PRON",
+        "tag": "PRP",
+        "dep": "nsubj",
+        "head_text": "come",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "would",
+        "lemma": "would",
+        "pos": "AUX",
+        "tag": "MD",
+        "dep": "aux",
+        "head_text": "come",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "come",
+        "lemma": "come",
+        "pos": "VERB",
+        "tag": "VB",
+        "dep": "ccomp",
+        "head_text": "said",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "to",
+        "lemma": "to",
+        "pos": "ADP",
+        "tag": "IN",
+        "dep": "prep",
+        "head_text": "come",
+        "head_pos": "VERB",
+        "role": "M"
+      },
+      {
+        "text": "the",
+        "lemma": "the",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "party",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "party",
+        "lemma": "party",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "pobj",
+        "head_text": "to",
+        "head_pos": "ADP",
+        "role": "O"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "pos": "PUNCT",
+        "tag": ".",
+        "dep": "punct",
+        "head_text": "said",
+        "head_pos": "VERB",
+        "role": ""
+      }
+    ]
+  },
+  {
+    "sentence": "The book which you lent me is very interesting.",
+    "svoc_str": "The(M) book(S) which(O) you(S) lent(V) me(O) is(V) very(M) interesting(C) .",
+    "tokens": [
+      {
+        "text": "The",
+        "lemma": "the",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "book",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "book",
+        "lemma": "book",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "nsubj",
+        "head_text": "is",
+        "head_pos": "AUX",
+        "role": "S"
+      },
+      {
+        "text": "which",
+        "lemma": "which",
+        "pos": "PRON",
+        "tag": "WDT",
+        "dep": "dobj",
+        "head_text": "lent",
+        "head_pos": "VERB",
+        "role": "O"
+      },
+      {
+        "text": "you",
+        "lemma": "you",
+        "pos": "PRON",
+        "tag": "PRP",
+        "dep": "nsubj",
+        "head_text": "lent",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "lent",
+        "lemma": "lend",
+        "pos": "VERB",
+        "tag": "VBD",
+        "dep": "relcl",
+        "head_text": "book",
+        "head_pos": "NOUN",
+        "role": "V"
+      },
+      {
+        "text": "me",
+        "lemma": "I",
+        "pos": "PRON",
+        "tag": "PRP",
+        "dep": "dobj",
+        "head_text": "lent",
+        "head_pos": "VERB",
+        "role": "O"
+      },
+      {
+        "text": "is",
+        "lemma": "be",
+        "pos": "AUX",
+        "tag": "VBZ",
+        "dep": "ROOT",
+        "head_text": "is",
+        "head_pos": "AUX",
+        "role": "V"
+      },
+      {
+        "text": "very",
+        "lemma": "very",
+        "pos": "ADV",
+        "tag": "RB",
+        "dep": "advmod",
+        "head_text": "interesting",
+        "head_pos": "ADJ",
+        "role": "M"
+      },
+      {
+        "text": "interesting",
+        "lemma": "interesting",
+        "pos": "ADJ",
+        "tag": "JJ",
+        "dep": "acomp",
+        "head_text": "is",
+        "head_pos": "AUX",
+        "role": "C"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "pos": "PUNCT",
+        "tag": ".",
+        "dep": "punct",
+        "head_text": "is",
+        "head_pos": "AUX",
+        "role": ""
+      }
+    ]
+  },
+  {
+    "sentence": "I wanted to go to the beach, but it started to rain.",
+    "svoc_str": "I(S) wanted(V) to go(V) to(M) the(M) beach(O) , but it(S) started(V) to rain(V) .",
+    "tokens": [
+      {
+        "text": "I",
+        "lemma": "I",
+        "pos": "PRON",
+        "tag": "PRP",
+        "dep": "nsubj",
+        "head_text": "wanted",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "wanted",
+        "lemma": "want",
+        "pos": "VERB",
+        "tag": "VBD",
+        "dep": "ROOT",
+        "head_text": "wanted",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "to",
+        "lemma": "to",
+        "pos": "PART",
+        "tag": "TO",
+        "dep": "aux",
+        "head_text": "go",
+        "head_pos": "VERB",
+        "role": ""
+      },
+      {
+        "text": "go",
+        "lemma": "go",
+        "pos": "VERB",
+        "tag": "VB",
+        "dep": "xcomp",
+        "head_text": "wanted",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "to",
+        "lemma": "to",
+        "pos": "ADP",
+        "tag": "IN",
+        "dep": "prep",
+        "head_text": "go",
+        "head_pos": "VERB",
+        "role": "M"
+      },
+      {
+        "text": "the",
+        "lemma": "the",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "beach",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "beach",
+        "lemma": "beach",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "pobj",
+        "head_text": "to",
+        "head_pos": "ADP",
+        "role": "O"
+      },
+      {
+        "text": ",",
+        "lemma": ",",
+        "pos": "PUNCT",
+        "tag": ",",
+        "dep": "punct",
+        "head_text": "wanted",
+        "head_pos": "VERB",
+        "role": ""
+      },
+      {
+        "text": "but",
+        "lemma": "but",
+        "pos": "CCONJ",
+        "tag": "CC",
+        "dep": "cc",
+        "head_text": "wanted",
+        "head_pos": "VERB",
+        "role": ""
+      },
+      {
+        "text": "it",
+        "lemma": "it",
+        "pos": "PRON",
+        "tag": "PRP",
+        "dep": "nsubj",
+        "head_text": "started",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "started",
+        "lemma": "start",
+        "pos": "VERB",
+        "tag": "VBD",
+        "dep": "conj",
+        "head_text": "wanted",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "to",
+        "lemma": "to",
+        "pos": "PART",
+        "tag": "TO",
+        "dep": "aux",
+        "head_text": "rain",
+        "head_pos": "VERB",
+        "role": ""
+      },
+      {
+        "text": "rain",
+        "lemma": "rain",
+        "pos": "VERB",
+        "tag": "VB",
+        "dep": "xcomp",
+        "head_text": "started",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "pos": "PUNCT",
+        "tag": ".",
+        "dep": "punct",
+        "head_text": "started",
+        "head_pos": "VERB",
+        "role": ""
+      }
+    ]
+  },
+  {
+    "sentence": "You can take the bus, or you can walk.",
+    "svoc_str": "You(S) can(V) take(V) the(M) bus(O) , or you(S) can(V) walk(V) .",
+    "tokens": [
+      {
+        "text": "You",
+        "lemma": "you",
+        "pos": "PRON",
+        "tag": "PRP",
+        "dep": "nsubj",
+        "head_text": "take",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "can",
+        "lemma": "can",
+        "pos": "AUX",
+        "tag": "MD",
+        "dep": "aux",
+        "head_text": "take",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "take",
+        "lemma": "take",
+        "pos": "VERB",
+        "tag": "VB",
+        "dep": "ROOT",
+        "head_text": "take",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "the",
+        "lemma": "the",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "bus",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "bus",
+        "lemma": "bus",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "dobj",
+        "head_text": "take",
+        "head_pos": "VERB",
+        "role": "O"
+      },
+      {
+        "text": ",",
+        "lemma": ",",
+        "pos": "PUNCT",
+        "tag": ",",
+        "dep": "punct",
+        "head_text": "take",
+        "head_pos": "VERB",
+        "role": ""
+      },
+      {
+        "text": "or",
+        "lemma": "or",
+        "pos": "CCONJ",
+        "tag": "CC",
+        "dep": "cc",
+        "head_text": "take",
+        "head_pos": "VERB",
+        "role": ""
+      },
+      {
+        "text": "you",
+        "lemma": "you",
+        "pos": "PRON",
+        "tag": "PRP",
+        "dep": "nsubj",
+        "head_text": "walk",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "can",
+        "lemma": "can",
+        "pos": "AUX",
+        "tag": "MD",
+        "dep": "aux",
+        "head_text": "walk",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "walk",
+        "lemma": "walk",
+        "pos": "VERB",
+        "tag": "VB",
+        "dep": "conj",
+        "head_text": "take",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "pos": "PUNCT",
+        "tag": ".",
+        "dep": "punct",
+        "head_text": "walk",
+        "head_pos": "VERB",
+        "role": ""
+      }
+    ]
+  },
+  {
+    "sentence": "Walking down the street, I saw an old friend.",
+    "svoc_str": "Walking(V) down(M) the(M) street(O) , I(S) saw(V) an(M) old(M) friend(O) .",
+    "tokens": [
+      {
+        "text": "Walking",
+        "lemma": "walk",
+        "pos": "VERB",
+        "tag": "VBG",
+        "dep": "advcl",
+        "head_text": "saw",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "down",
+        "lemma": "down",
+        "pos": "ADP",
+        "tag": "IN",
+        "dep": "prep",
+        "head_text": "Walking",
+        "head_pos": "VERB",
+        "role": "M"
+      },
+      {
+        "text": "the",
+        "lemma": "the",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "street",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "street",
+        "lemma": "street",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "pobj",
+        "head_text": "down",
+        "head_pos": "ADP",
+        "role": "O"
+      },
+      {
+        "text": ",",
+        "lemma": ",",
+        "pos": "PUNCT",
+        "tag": ",",
+        "dep": "punct",
+        "head_text": "saw",
+        "head_pos": "VERB",
+        "role": ""
+      },
+      {
+        "text": "I",
+        "lemma": "I",
+        "pos": "PRON",
+        "tag": "PRP",
+        "dep": "nsubj",
+        "head_text": "saw",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "saw",
+        "lemma": "see",
+        "pos": "VERB",
+        "tag": "VBD",
+        "dep": "ROOT",
+        "head_text": "saw",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "an",
+        "lemma": "an",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "friend",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "old",
+        "lemma": "old",
+        "pos": "ADJ",
+        "tag": "JJ",
+        "dep": "amod",
+        "head_text": "friend",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "friend",
+        "lemma": "friend",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "dobj",
+        "head_text": "saw",
+        "head_pos": "VERB",
+        "role": "O"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "pos": "PUNCT",
+        "tag": ".",
+        "dep": "punct",
+        "head_text": "saw",
+        "head_pos": "VERB",
+        "role": ""
+      }
+    ]
+  },
+  {
+    "sentence": "Seen from a distance, the island looks like a turtle.",
+    "svoc_str": "Seen(V) from(M) a(M) distance(O) , the(M) island(S) looks(V) like(M) a(M) turtle(O) .",
+    "tokens": [
+      {
+        "text": "Seen",
+        "lemma": "see",
+        "pos": "VERB",
+        "tag": "VBN",
+        "dep": "advcl",
+        "head_text": "looks",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "from",
+        "lemma": "from",
+        "pos": "ADP",
+        "tag": "IN",
+        "dep": "prep",
+        "head_text": "Seen",
+        "head_pos": "VERB",
+        "role": "M"
+      },
+      {
+        "text": "a",
+        "lemma": "a",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "distance",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "distance",
+        "lemma": "distance",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "pobj",
+        "head_text": "from",
+        "head_pos": "ADP",
+        "role": "O"
+      },
+      {
+        "text": ",",
+        "lemma": ",",
+        "pos": "PUNCT",
+        "tag": ",",
+        "dep": "punct",
+        "head_text": "looks",
+        "head_pos": "VERB",
+        "role": ""
+      },
+      {
+        "text": "the",
+        "lemma": "the",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "island",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "island",
+        "lemma": "island",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "nsubj",
+        "head_text": "looks",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "looks",
+        "lemma": "look",
+        "pos": "VERB",
+        "tag": "VBZ",
+        "dep": "ROOT",
+        "head_text": "looks",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "like",
+        "lemma": "like",
+        "pos": "ADP",
+        "tag": "IN",
+        "dep": "prep",
+        "head_text": "looks",
+        "head_pos": "VERB",
+        "role": "M"
+      },
+      {
+        "text": "a",
+        "lemma": "a",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "turtle",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "turtle",
+        "lemma": "turtle",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "pobj",
+        "head_text": "like",
+        "head_pos": "ADP",
+        "role": "O"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "pos": "PUNCT",
+        "tag": ".",
+        "dep": "punct",
+        "head_text": "looks",
+        "head_pos": "VERB",
+        "role": ""
+      }
+    ]
+  },
+  {
+    "sentence": "Having finished his homework, he went to bed.",
+    "svoc_str": "Having(V) finished(V) his(M) homework(O) , he(S) went(V) to(M) bed(O) .",
+    "tokens": [
+      {
+        "text": "Having",
+        "lemma": "having",
+        "pos": "AUX",
+        "tag": "VBG",
+        "dep": "aux",
+        "head_text": "finished",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "finished",
+        "lemma": "finish",
+        "pos": "VERB",
+        "tag": "VBN",
+        "dep": "advcl",
+        "head_text": "went",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "his",
+        "lemma": "his",
+        "pos": "PRON",
+        "tag": "PRP$",
+        "dep": "poss",
+        "head_text": "homework",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "homework",
+        "lemma": "homework",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "dobj",
+        "head_text": "finished",
+        "head_pos": "VERB",
+        "role": "O"
+      },
+      {
+        "text": ",",
+        "lemma": ",",
+        "pos": "PUNCT",
+        "tag": ",",
+        "dep": "punct",
+        "head_text": "went",
+        "head_pos": "VERB",
+        "role": ""
+      },
+      {
+        "text": "he",
+        "lemma": "he",
+        "pos": "PRON",
+        "tag": "PRP",
+        "dep": "nsubj",
+        "head_text": "went",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "went",
+        "lemma": "go",
+        "pos": "VERB",
+        "tag": "VBD",
+        "dep": "ROOT",
+        "head_text": "went",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "to",
+        "lemma": "to",
+        "pos": "ADP",
+        "tag": "IN",
+        "dep": "prep",
+        "head_text": "went",
+        "head_pos": "VERB",
+        "role": "M"
+      },
+      {
+        "text": "bed",
+        "lemma": "bed",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "pobj",
+        "head_text": "to",
+        "head_pos": "ADP",
+        "role": "O"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "pos": "PUNCT",
+        "tag": ".",
+        "dep": "punct",
+        "head_text": "went",
+        "head_pos": "VERB",
+        "role": ""
+      }
+    ]
+  },
+  {
+    "sentence": "Never have I seen such a beautiful sunset.",
+    "svoc_str": "Never have(V) I(S) seen(V) such a(M) beautiful(M) sunset(O) .",
+    "tokens": [
+      {
+        "text": "Never",
+        "lemma": "never",
+        "pos": "ADV",
+        "tag": "RB",
+        "dep": "neg",
+        "head_text": "seen",
+        "head_pos": "VERB",
+        "role": ""
+      },
+      {
+        "text": "have",
+        "lemma": "have",
+        "pos": "AUX",
+        "tag": "VB",
+        "dep": "aux",
+        "head_text": "seen",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "I",
+        "lemma": "I",
+        "pos": "PRON",
+        "tag": "PRP",
+        "dep": "nsubj",
+        "head_text": "seen",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "seen",
+        "lemma": "see",
+        "pos": "VERB",
+        "tag": "VBN",
+        "dep": "ROOT",
+        "head_text": "seen",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "such",
+        "lemma": "such",
+        "pos": "DET",
+        "tag": "PDT",
+        "dep": "predet",
+        "head_text": "sunset",
+        "head_pos": "NOUN",
+        "role": ""
+      },
+      {
+        "text": "a",
+        "lemma": "a",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "sunset",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "beautiful",
+        "lemma": "beautiful",
+        "pos": "ADJ",
+        "tag": "JJ",
+        "dep": "amod",
+        "head_text": "sunset",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "sunset",
+        "lemma": "sunset",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "dobj",
+        "head_text": "seen",
+        "head_pos": "VERB",
+        "role": "O"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "pos": "PUNCT",
+        "tag": ".",
+        "dep": "punct",
+        "head_text": "seen",
+        "head_pos": "VERB",
+        "role": ""
+      }
+    ]
+  },
+  {
+    "sentence": "Hardly had I arrived when the phone rang.",
+    "svoc_str": "Hardly(M) had(V) I(S) arrived(V) when(M) the(M) phone(C) rang(M) .",
+    "tokens": [
+      {
+        "text": "Hardly",
+        "lemma": "hardly",
+        "pos": "ADV",
+        "tag": "RB",
+        "dep": "advmod",
+        "head_text": "arrived",
+        "head_pos": "VERB",
+        "role": "M"
+      },
+      {
+        "text": "had",
+        "lemma": "have",
+        "pos": "AUX",
+        "tag": "VBD",
+        "dep": "aux",
+        "head_text": "arrived",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "I",
+        "lemma": "I",
+        "pos": "PRON",
+        "tag": "PRP",
+        "dep": "nsubj",
+        "head_text": "arrived",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "arrived",
+        "lemma": "arrive",
+        "pos": "VERB",
+        "tag": "VBD",
+        "dep": "ROOT",
+        "head_text": "arrived",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "when",
+        "lemma": "when",
+        "pos": "SCONJ",
+        "tag": "WRB",
+        "dep": "advmod",
+        "head_text": "rang",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "the",
+        "lemma": "the",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "rang",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "phone",
+        "lemma": "phone",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "compound",
+        "head_text": "rang",
+        "head_pos": "NOUN",
+        "role": "C"
+      },
+      {
+        "text": "rang",
+        "lemma": "rang",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "advcl",
+        "head_text": "arrived",
+        "head_pos": "VERB",
+        "role": "M"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "pos": "PUNCT",
+        "tag": ".",
+        "dep": "punct",
+        "head_text": "arrived",
+        "head_pos": "VERB",
+        "role": ""
+      }
+    ]
+  },
+  {
+    "sentence": "Only then did I understand what she meant.",
+    "svoc_str": "Only(M) then(M) did(V) I(S) understand(V) what(O) she(S) meant(V) .",
+    "tokens": [
+      {
+        "text": "Only",
+        "lemma": "only",
+        "pos": "ADV",
+        "tag": "RB",
+        "dep": "advmod",
+        "head_text": "then",
+        "head_pos": "ADV",
+        "role": "M"
+      },
+      {
+        "text": "then",
+        "lemma": "then",
+        "pos": "ADV",
+        "tag": "RB",
+        "dep": "advmod",
+        "head_text": "understand",
+        "head_pos": "VERB",
+        "role": "M"
+      },
+      {
+        "text": "did",
+        "lemma": "do",
+        "pos": "AUX",
+        "tag": "VBD",
+        "dep": "aux",
+        "head_text": "understand",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "I",
+        "lemma": "I",
+        "pos": "PRON",
+        "tag": "PRP",
+        "dep": "nsubj",
+        "head_text": "understand",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "understand",
+        "lemma": "understand",
+        "pos": "VERB",
+        "tag": "VB",
+        "dep": "ROOT",
+        "head_text": "understand",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "what",
+        "lemma": "what",
+        "pos": "PRON",
+        "tag": "WP",
+        "dep": "dobj",
+        "head_text": "meant",
+        "head_pos": "VERB",
+        "role": "O"
+      },
+      {
+        "text": "she",
+        "lemma": "she",
+        "pos": "PRON",
+        "tag": "PRP",
+        "dep": "nsubj",
+        "head_text": "meant",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "meant",
+        "lemma": "mean",
+        "pos": "VERB",
+        "tag": "VBD",
+        "dep": "ccomp",
+        "head_text": "understand",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "pos": "PUNCT",
+        "tag": ".",
+        "dep": "punct",
+        "head_text": "understand",
+        "head_pos": "VERB",
+        "role": ""
+      }
+    ]
+  },
+  {
+    "sentence": "It was John who broke the window.",
+    "svoc_str": "It(S) was(V) John(C) who(S) broke(V) the(M) window(O) .",
+    "tokens": [
+      {
+        "text": "It",
+        "lemma": "it",
+        "pos": "PRON",
+        "tag": "PRP",
+        "dep": "nsubj",
+        "head_text": "was",
+        "head_pos": "AUX",
+        "role": "S"
+      },
+      {
+        "text": "was",
+        "lemma": "be",
+        "pos": "AUX",
+        "tag": "VBD",
+        "dep": "ROOT",
+        "head_text": "was",
+        "head_pos": "AUX",
+        "role": "V"
+      },
+      {
+        "text": "John",
+        "lemma": "John",
+        "pos": "PROPN",
+        "tag": "NNP",
+        "dep": "attr",
+        "head_text": "was",
+        "head_pos": "AUX",
+        "role": "C"
+      },
+      {
+        "text": "who",
+        "lemma": "who",
+        "pos": "PRON",
+        "tag": "WP",
+        "dep": "nsubj",
+        "head_text": "broke",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "broke",
+        "lemma": "break",
+        "pos": "VERB",
+        "tag": "VBD",
+        "dep": "ccomp",
+        "head_text": "was",
+        "head_pos": "AUX",
+        "role": "V"
+      },
+      {
+        "text": "the",
+        "lemma": "the",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "window",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "window",
+        "lemma": "window",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "dobj",
+        "head_text": "broke",
+        "head_pos": "VERB",
+        "role": "O"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "pos": "PUNCT",
+        "tag": ".",
+        "dep": "punct",
+        "head_text": "was",
+        "head_pos": "AUX",
+        "role": ""
+      }
+    ]
+  },
+  {
+    "sentence": "It is this book that I want to read.",
+    "svoc_str": "It(S) is(V) this(M) book(C) that(O) I(S) want(V) to read(V) .",
+    "tokens": [
+      {
+        "text": "It",
+        "lemma": "it",
+        "pos": "PRON",
+        "tag": "PRP",
+        "dep": "nsubj",
+        "head_text": "is",
+        "head_pos": "AUX",
+        "role": "S"
+      },
+      {
+        "text": "is",
+        "lemma": "be",
+        "pos": "AUX",
+        "tag": "VBZ",
+        "dep": "ROOT",
+        "head_text": "is",
+        "head_pos": "AUX",
+        "role": "V"
+      },
+      {
+        "text": "this",
+        "lemma": "this",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "book",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "book",
+        "lemma": "book",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "attr",
+        "head_text": "is",
+        "head_pos": "AUX",
+        "role": "C"
+      },
+      {
+        "text": "that",
+        "lemma": "that",
+        "pos": "PRON",
+        "tag": "WDT",
+        "dep": "dobj",
+        "head_text": "read",
+        "head_pos": "VERB",
+        "role": "O"
+      },
+      {
+        "text": "I",
+        "lemma": "I",
+        "pos": "PRON",
+        "tag": "PRP",
+        "dep": "nsubj",
+        "head_text": "want",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "want",
+        "lemma": "want",
+        "pos": "VERB",
+        "tag": "VBP",
+        "dep": "ccomp",
+        "head_text": "is",
+        "head_pos": "AUX",
+        "role": "V"
+      },
+      {
+        "text": "to",
+        "lemma": "to",
+        "pos": "PART",
+        "tag": "TO",
+        "dep": "aux",
+        "head_text": "read",
+        "head_pos": "VERB",
+        "role": ""
+      },
+      {
+        "text": "read",
+        "lemma": "read",
+        "pos": "VERB",
+        "tag": "VB",
+        "dep": "xcomp",
+        "head_text": "want",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "pos": "PUNCT",
+        "tag": ".",
+        "dep": "punct",
+        "head_text": "is",
+        "head_pos": "AUX",
+        "role": ""
+      }
+    ]
+  },
+  {
+    "sentence": "The house is said to have been built in the 18th century.",
+    "svoc_str": "The(M) house(S) is(V) said(V) to have(V) been(V) built(V) in(M) the(M) 18th(M) century(O) .",
+    "tokens": [
+      {
+        "text": "The",
+        "lemma": "the",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "house",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "house",
+        "lemma": "house",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "nsubjpass",
+        "head_text": "said",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "is",
+        "lemma": "be",
+        "pos": "AUX",
+        "tag": "VBZ",
+        "dep": "auxpass",
+        "head_text": "said",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "said",
+        "lemma": "say",
+        "pos": "VERB",
+        "tag": "VBN",
+        "dep": "ROOT",
+        "head_text": "said",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "to",
+        "lemma": "to",
+        "pos": "PART",
+        "tag": "TO",
+        "dep": "aux",
+        "head_text": "built",
+        "head_pos": "VERB",
+        "role": ""
+      },
+      {
+        "text": "have",
+        "lemma": "have",
+        "pos": "AUX",
+        "tag": "VB",
+        "dep": "aux",
+        "head_text": "built",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "been",
+        "lemma": "be",
+        "pos": "AUX",
+        "tag": "VBN",
+        "dep": "auxpass",
+        "head_text": "built",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "built",
+        "lemma": "build",
+        "pos": "VERB",
+        "tag": "VBN",
+        "dep": "xcomp",
+        "head_text": "said",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "in",
+        "lemma": "in",
+        "pos": "ADP",
+        "tag": "IN",
+        "dep": "prep",
+        "head_text": "built",
+        "head_pos": "VERB",
+        "role": "M"
+      },
+      {
+        "text": "the",
+        "lemma": "the",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "century",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "18th",
+        "lemma": "18th",
+        "pos": "ADJ",
+        "tag": "JJ",
+        "dep": "amod",
+        "head_text": "century",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "century",
+        "lemma": "century",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "pobj",
+        "head_text": "in",
+        "head_pos": "ADP",
+        "role": "O"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "pos": "PUNCT",
+        "tag": ".",
+        "dep": "punct",
+        "head_text": "said",
+        "head_pos": "VERB",
+        "role": ""
+      }
+    ]
+  },
+  {
+    "sentence": "The problem was solved by the student who came from Japan.",
+    "svoc_str": "The(M) problem(S) was(V) solved(V) by the(M) student(O) who(S) came(V) from(M) Japan(O) .",
+    "tokens": [
+      {
+        "text": "The",
+        "lemma": "the",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "problem",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "problem",
+        "lemma": "problem",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "nsubjpass",
+        "head_text": "solved",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "was",
+        "lemma": "be",
+        "pos": "AUX",
+        "tag": "VBD",
+        "dep": "auxpass",
+        "head_text": "solved",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "solved",
+        "lemma": "solve",
+        "pos": "VERB",
+        "tag": "VBN",
+        "dep": "ROOT",
+        "head_text": "solved",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "by",
+        "lemma": "by",
+        "pos": "ADP",
+        "tag": "IN",
+        "dep": "agent",
+        "head_text": "solved",
+        "head_pos": "VERB",
+        "role": ""
+      },
+      {
+        "text": "the",
+        "lemma": "the",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "student",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "student",
+        "lemma": "student",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "pobj",
+        "head_text": "by",
+        "head_pos": "ADP",
+        "role": "O"
+      },
+      {
+        "text": "who",
+        "lemma": "who",
+        "pos": "PRON",
+        "tag": "WP",
+        "dep": "nsubj",
+        "head_text": "came",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "came",
+        "lemma": "come",
+        "pos": "VERB",
+        "tag": "VBD",
+        "dep": "relcl",
+        "head_text": "student",
+        "head_pos": "NOUN",
+        "role": "V"
+      },
+      {
+        "text": "from",
+        "lemma": "from",
+        "pos": "ADP",
+        "tag": "IN",
+        "dep": "prep",
+        "head_text": "came",
+        "head_pos": "VERB",
+        "role": "M"
+      },
+      {
+        "text": "Japan",
+        "lemma": "Japan",
+        "pos": "PROPN",
+        "tag": "NNP",
+        "dep": "pobj",
+        "head_text": "from",
+        "head_pos": "ADP",
+        "role": "O"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "pos": "PUNCT",
+        "tag": ".",
+        "dep": "punct",
+        "head_text": "solved",
+        "head_pos": "VERB",
+        "role": ""
+      }
+    ]
+  },
+  {
+    "sentence": "The extremely tall man with a black hat quickly walked across the crowded street.",
+    "svoc_str": "The(M) extremely(M) tall(M) man(S) with(M) a(M) black(M) hat(O) quickly(M) walked(V) across(M) the(M) crowded(M) street(O) .",
+    "tokens": [
+      {
+        "text": "The",
+        "lemma": "the",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "man",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "extremely",
+        "lemma": "extremely",
+        "pos": "ADV",
+        "tag": "RB",
+        "dep": "advmod",
+        "head_text": "tall",
+        "head_pos": "ADJ",
+        "role": "M"
+      },
+      {
+        "text": "tall",
+        "lemma": "tall",
+        "pos": "ADJ",
+        "tag": "JJ",
+        "dep": "amod",
+        "head_text": "man",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "man",
+        "lemma": "man",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "nsubj",
+        "head_text": "walked",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "with",
+        "lemma": "with",
+        "pos": "ADP",
+        "tag": "IN",
+        "dep": "prep",
+        "head_text": "man",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "a",
+        "lemma": "a",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "hat",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "black",
+        "lemma": "black",
+        "pos": "ADJ",
+        "tag": "JJ",
+        "dep": "amod",
+        "head_text": "hat",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "hat",
+        "lemma": "hat",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "pobj",
+        "head_text": "with",
+        "head_pos": "ADP",
+        "role": "O"
+      },
+      {
+        "text": "quickly",
+        "lemma": "quickly",
+        "pos": "ADV",
+        "tag": "RB",
+        "dep": "advmod",
+        "head_text": "walked",
+        "head_pos": "VERB",
+        "role": "M"
+      },
+      {
+        "text": "walked",
+        "lemma": "walk",
+        "pos": "VERB",
+        "tag": "VBD",
+        "dep": "ROOT",
+        "head_text": "walked",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "across",
+        "lemma": "across",
+        "pos": "ADP",
+        "tag": "IN",
+        "dep": "prep",
+        "head_text": "walked",
+        "head_pos": "VERB",
+        "role": "M"
+      },
+      {
+        "text": "the",
+        "lemma": "the",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "street",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "crowded",
+        "lemma": "crowded",
+        "pos": "ADJ",
+        "tag": "JJ",
+        "dep": "amod",
+        "head_text": "street",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "street",
+        "lemma": "street",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "pobj",
+        "head_text": "across",
+        "head_pos": "ADP",
+        "role": "O"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "pos": "PUNCT",
+        "tag": ".",
+        "dep": "punct",
+        "head_text": "walked",
+        "head_pos": "VERB",
+        "role": ""
+      }
+    ]
+  },
+  {
+    "sentence": "To learn a new language is difficult.",
+    "svoc_str": "To learn(S) a(M) new(M) language(O) is(V) difficult(C) .",
+    "tokens": [
+      {
+        "text": "To",
+        "lemma": "to",
+        "pos": "PART",
+        "tag": "TO",
+        "dep": "aux",
+        "head_text": "learn",
+        "head_pos": "VERB",
+        "role": ""
+      },
+      {
+        "text": "learn",
+        "lemma": "learn",
+        "pos": "VERB",
+        "tag": "VB",
+        "dep": "csubj",
+        "head_text": "is",
+        "head_pos": "AUX",
+        "role": "S"
+      },
+      {
+        "text": "a",
+        "lemma": "a",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "language",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "new",
+        "lemma": "new",
+        "pos": "ADJ",
+        "tag": "JJ",
+        "dep": "amod",
+        "head_text": "language",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "language",
+        "lemma": "language",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "dobj",
+        "head_text": "learn",
+        "head_pos": "VERB",
+        "role": "O"
+      },
+      {
+        "text": "is",
+        "lemma": "be",
+        "pos": "AUX",
+        "tag": "VBZ",
+        "dep": "ROOT",
+        "head_text": "is",
+        "head_pos": "AUX",
+        "role": "V"
+      },
+      {
+        "text": "difficult",
+        "lemma": "difficult",
+        "pos": "ADJ",
+        "tag": "JJ",
+        "dep": "acomp",
+        "head_text": "is",
+        "head_pos": "AUX",
+        "role": "C"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "pos": "PUNCT",
+        "tag": ".",
+        "dep": "punct",
+        "head_text": "is",
+        "head_pos": "AUX",
+        "role": ""
+      }
+    ]
+  },
+  {
+    "sentence": "I have a lot of homework to do.",
+    "svoc_str": "I(S) have(V) a(M) lot(O) of(M) homework(O) to do(V) .",
+    "tokens": [
+      {
+        "text": "I",
+        "lemma": "I",
+        "pos": "PRON",
+        "tag": "PRP",
+        "dep": "nsubj",
+        "head_text": "have",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "have",
+        "lemma": "have",
+        "pos": "VERB",
+        "tag": "VBP",
+        "dep": "ROOT",
+        "head_text": "have",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "a",
+        "lemma": "a",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "lot",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "lot",
+        "lemma": "lot",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "dobj",
+        "head_text": "have",
+        "head_pos": "VERB",
+        "role": "O"
+      },
+      {
+        "text": "of",
+        "lemma": "of",
+        "pos": "ADP",
+        "tag": "IN",
+        "dep": "prep",
+        "head_text": "lot",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "homework",
+        "lemma": "homework",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "pobj",
+        "head_text": "of",
+        "head_pos": "ADP",
+        "role": "O"
+      },
+      {
+        "text": "to",
+        "lemma": "to",
+        "pos": "PART",
+        "tag": "TO",
+        "dep": "aux",
+        "head_text": "do",
+        "head_pos": "VERB",
+        "role": ""
+      },
+      {
+        "text": "do",
+        "lemma": "do",
+        "pos": "VERB",
+        "tag": "VB",
+        "dep": "relcl",
+        "head_text": "lot",
+        "head_pos": "NOUN",
+        "role": "V"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "pos": "PUNCT",
+        "tag": ".",
+        "dep": "punct",
+        "head_text": "have",
+        "head_pos": "VERB",
+        "role": ""
+      }
+    ]
+  },
+  {
+    "sentence": "He went to the store to buy some milk.",
+    "svoc_str": "He(S) went(V) to(M) the(M) store(O) to buy(V) some(M) milk(O) .",
+    "tokens": [
+      {
+        "text": "He",
+        "lemma": "he",
+        "pos": "PRON",
+        "tag": "PRP",
+        "dep": "nsubj",
+        "head_text": "went",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "went",
+        "lemma": "go",
+        "pos": "VERB",
+        "tag": "VBD",
+        "dep": "ROOT",
+        "head_text": "went",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "to",
+        "lemma": "to",
+        "pos": "ADP",
+        "tag": "IN",
+        "dep": "prep",
+        "head_text": "went",
+        "head_pos": "VERB",
+        "role": "M"
+      },
+      {
+        "text": "the",
+        "lemma": "the",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "store",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "store",
+        "lemma": "store",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "pobj",
+        "head_text": "to",
+        "head_pos": "ADP",
+        "role": "O"
+      },
+      {
+        "text": "to",
+        "lemma": "to",
+        "pos": "PART",
+        "tag": "TO",
+        "dep": "aux",
+        "head_text": "buy",
+        "head_pos": "VERB",
+        "role": ""
+      },
+      {
+        "text": "buy",
+        "lemma": "buy",
+        "pos": "VERB",
+        "tag": "VB",
+        "dep": "advcl",
+        "head_text": "went",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "some",
+        "lemma": "some",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "milk",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "milk",
+        "lemma": "milk",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "dobj",
+        "head_text": "buy",
+        "head_pos": "VERB",
+        "role": "O"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "pos": "PUNCT",
+        "tag": ".",
+        "dep": "punct",
+        "head_text": "went",
+        "head_pos": "VERB",
+        "role": ""
+      }
+    ]
+  },
+  {
+    "sentence": "Reading books is my favorite hobby.",
+    "svoc_str": "Reading(S) books(O) is(V) my(M) favorite(M) hobby(C) .",
+    "tokens": [
+      {
+        "text": "Reading",
+        "lemma": "read",
+        "pos": "VERB",
+        "tag": "VBG",
+        "dep": "csubj",
+        "head_text": "is",
+        "head_pos": "AUX",
+        "role": "S"
+      },
+      {
+        "text": "books",
+        "lemma": "book",
+        "pos": "NOUN",
+        "tag": "NNS",
+        "dep": "dobj",
+        "head_text": "Reading",
+        "head_pos": "VERB",
+        "role": "O"
+      },
+      {
+        "text": "is",
+        "lemma": "be",
+        "pos": "AUX",
+        "tag": "VBZ",
+        "dep": "ROOT",
+        "head_text": "is",
+        "head_pos": "AUX",
+        "role": "V"
+      },
+      {
+        "text": "my",
+        "lemma": "my",
+        "pos": "PRON",
+        "tag": "PRP$",
+        "dep": "poss",
+        "head_text": "hobby",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "favorite",
+        "lemma": "favorite",
+        "pos": "ADJ",
+        "tag": "JJ",
+        "dep": "amod",
+        "head_text": "hobby",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "hobby",
+        "lemma": "hobby",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "attr",
+        "head_text": "is",
+        "head_pos": "AUX",
+        "role": "C"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "pos": "PUNCT",
+        "tag": ".",
+        "dep": "punct",
+        "head_text": "is",
+        "head_pos": "AUX",
+        "role": ""
+      }
+    ]
+  },
+  {
+    "sentence": "He is good at playing the piano.",
+    "svoc_str": "He(S) is(V) good(C) at(M) playing(V) the(M) piano(O) .",
+    "tokens": [
+      {
+        "text": "He",
+        "lemma": "he",
+        "pos": "PRON",
+        "tag": "PRP",
+        "dep": "nsubj",
+        "head_text": "is",
+        "head_pos": "AUX",
+        "role": "S"
+      },
+      {
+        "text": "is",
+        "lemma": "be",
+        "pos": "AUX",
+        "tag": "VBZ",
+        "dep": "ROOT",
+        "head_text": "is",
+        "head_pos": "AUX",
+        "role": "V"
+      },
+      {
+        "text": "good",
+        "lemma": "good",
+        "pos": "ADJ",
+        "tag": "JJ",
+        "dep": "acomp",
+        "head_text": "is",
+        "head_pos": "AUX",
+        "role": "C"
+      },
+      {
+        "text": "at",
+        "lemma": "at",
+        "pos": "ADP",
+        "tag": "IN",
+        "dep": "prep",
+        "head_text": "good",
+        "head_pos": "ADJ",
+        "role": "M"
+      },
+      {
+        "text": "playing",
+        "lemma": "play",
+        "pos": "VERB",
+        "tag": "VBG",
+        "dep": "pcomp",
+        "head_text": "at",
+        "head_pos": "ADP",
+        "role": "V"
+      },
+      {
+        "text": "the",
+        "lemma": "the",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "piano",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "piano",
+        "lemma": "piano",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "dobj",
+        "head_text": "playing",
+        "head_pos": "VERB",
+        "role": "O"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "pos": "PUNCT",
+        "tag": ".",
+        "dep": "punct",
+        "head_text": "is",
+        "head_pos": "AUX",
+        "role": ""
+      }
+    ]
+  },
+  {
+    "sentence": "She likes apples, and I oranges.",
+    "svoc_str": "She(S) likes(V) apples(O) , and I(S) oranges(V) .",
+    "tokens": [
+      {
+        "text": "She",
+        "lemma": "she",
+        "pos": "PRON",
+        "tag": "PRP",
+        "dep": "nsubj",
+        "head_text": "likes",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "likes",
+        "lemma": "like",
+        "pos": "VERB",
+        "tag": "VBZ",
+        "dep": "ROOT",
+        "head_text": "likes",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "apples",
+        "lemma": "apple",
+        "pos": "NOUN",
+        "tag": "NNS",
+        "dep": "dobj",
+        "head_text": "likes",
+        "head_pos": "VERB",
+        "role": "O"
+      },
+      {
+        "text": ",",
+        "lemma": ",",
+        "pos": "PUNCT",
+        "tag": ",",
+        "dep": "punct",
+        "head_text": "likes",
+        "head_pos": "VERB",
+        "role": ""
+      },
+      {
+        "text": "and",
+        "lemma": "and",
+        "pos": "CCONJ",
+        "tag": "CC",
+        "dep": "cc",
+        "head_text": "likes",
+        "head_pos": "VERB",
+        "role": ""
+      },
+      {
+        "text": "I",
+        "lemma": "I",
+        "pos": "PRON",
+        "tag": "PRP",
+        "dep": "nsubj",
+        "head_text": "oranges",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "oranges",
+        "lemma": "orange",
+        "pos": "VERB",
+        "tag": "VBZ",
+        "dep": "conj",
+        "head_text": "likes",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "pos": "PUNCT",
+        "tag": ".",
+        "dep": "punct",
+        "head_text": "oranges",
+        "head_pos": "VERB",
+        "role": ""
+      }
+    ]
+  },
+  {
+    "sentence": "If possible, please send me the report by tomorrow.",
+    "svoc_str": "If(M) possible(M) , please send(V) me(O) the(M) report(O) by(M) tomorrow(O) .",
+    "tokens": [
+      {
+        "text": "If",
+        "lemma": "if",
+        "pos": "SCONJ",
+        "tag": "IN",
+        "dep": "mark",
+        "head_text": "possible",
+        "head_pos": "ADJ",
+        "role": "M"
+      },
+      {
+        "text": "possible",
+        "lemma": "possible",
+        "pos": "ADJ",
+        "tag": "JJ",
+        "dep": "advcl",
+        "head_text": "send",
+        "head_pos": "VERB",
+        "role": "M"
+      },
+      {
+        "text": ",",
+        "lemma": ",",
+        "pos": "PUNCT",
+        "tag": ",",
+        "dep": "punct",
+        "head_text": "send",
+        "head_pos": "VERB",
+        "role": ""
+      },
+      {
+        "text": "please",
+        "lemma": "please",
+        "pos": "INTJ",
+        "tag": "UH",
+        "dep": "intj",
+        "head_text": "send",
+        "head_pos": "VERB",
+        "role": ""
+      },
+      {
+        "text": "send",
+        "lemma": "send",
+        "pos": "VERB",
+        "tag": "VB",
+        "dep": "ROOT",
+        "head_text": "send",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "me",
+        "lemma": "I",
+        "pos": "PRON",
+        "tag": "PRP",
+        "dep": "dative",
+        "head_text": "send",
+        "head_pos": "VERB",
+        "role": "O"
+      },
+      {
+        "text": "the",
+        "lemma": "the",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "report",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "report",
+        "lemma": "report",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "dobj",
+        "head_text": "send",
+        "head_pos": "VERB",
+        "role": "O"
+      },
+      {
+        "text": "by",
+        "lemma": "by",
+        "pos": "ADP",
+        "tag": "IN",
+        "dep": "prep",
+        "head_text": "send",
+        "head_pos": "VERB",
+        "role": "M"
+      },
+      {
+        "text": "tomorrow",
+        "lemma": "tomorrow",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "pobj",
+        "head_text": "by",
+        "head_pos": "ADP",
+        "role": "O"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "pos": "PUNCT",
+        "tag": ".",
+        "dep": "punct",
+        "head_text": "send",
+        "head_pos": "VERB",
+        "role": ""
+      }
+    ]
+  },
+  {
+    "sentence": "They elected him president of the club.",
+    "svoc_str": "They(S) elected(V) him(O) president of(M) the(M) club(O) .",
+    "tokens": [
+      {
+        "text": "They",
+        "lemma": "they",
+        "pos": "PRON",
+        "tag": "PRP",
+        "dep": "nsubj",
+        "head_text": "elected",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "elected",
+        "lemma": "elect",
+        "pos": "VERB",
+        "tag": "VBD",
+        "dep": "ROOT",
+        "head_text": "elected",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "him",
+        "lemma": "he",
+        "pos": "PRON",
+        "tag": "PRP",
+        "dep": "dobj",
+        "head_text": "elected",
+        "head_pos": "VERB",
+        "role": "O"
+      },
+      {
+        "text": "president",
+        "lemma": "president",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "oprd",
+        "head_text": "elected",
+        "head_pos": "VERB",
+        "role": ""
+      },
+      {
+        "text": "of",
+        "lemma": "of",
+        "pos": "ADP",
+        "tag": "IN",
+        "dep": "prep",
+        "head_text": "president",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "the",
+        "lemma": "the",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "club",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "club",
+        "lemma": "club",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "pobj",
+        "head_text": "of",
+        "head_pos": "ADP",
+        "role": "O"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "pos": "PUNCT",
+        "tag": ".",
+        "dep": "punct",
+        "head_text": "elected",
+        "head_pos": "VERB",
+        "role": ""
+      }
+    ]
+  },
+  {
+    "sentence": "I found the book very interesting.",
+    "svoc_str": "I(S) found(V) the(M) book(S) very(M) interesting(C) .",
+    "tokens": [
+      {
+        "text": "I",
+        "lemma": "I",
+        "pos": "PRON",
+        "tag": "PRP",
+        "dep": "nsubj",
+        "head_text": "found",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "found",
+        "lemma": "find",
+        "pos": "VERB",
+        "tag": "VBD",
+        "dep": "ROOT",
+        "head_text": "found",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "the",
+        "lemma": "the",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "book",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "book",
+        "lemma": "book",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "nsubj",
+        "head_text": "interesting",
+        "head_pos": "ADJ",
+        "role": "S"
+      },
+      {
+        "text": "very",
+        "lemma": "very",
+        "pos": "ADV",
+        "tag": "RB",
+        "dep": "advmod",
+        "head_text": "interesting",
+        "head_pos": "ADJ",
+        "role": "M"
+      },
+      {
+        "text": "interesting",
+        "lemma": "interesting",
+        "pos": "ADJ",
+        "tag": "JJ",
+        "dep": "ccomp",
+        "head_text": "found",
+        "head_pos": "VERB",
+        "role": "C"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "pos": "PUNCT",
+        "tag": ".",
+        "dep": "punct",
+        "head_text": "found",
+        "head_pos": "VERB",
+        "role": ""
+      }
+    ]
+  },
+  {
+    "sentence": "She made me happy.",
+    "svoc_str": "She(S) made(V) me(S) happy(C) .",
+    "tokens": [
+      {
+        "text": "She",
+        "lemma": "she",
+        "pos": "PRON",
+        "tag": "PRP",
+        "dep": "nsubj",
+        "head_text": "made",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "made",
+        "lemma": "make",
+        "pos": "VERB",
+        "tag": "VBD",
+        "dep": "ROOT",
+        "head_text": "made",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "me",
+        "lemma": "I",
+        "pos": "PRON",
+        "tag": "PRP",
+        "dep": "nsubj",
+        "head_text": "happy",
+        "head_pos": "ADJ",
+        "role": "S"
+      },
+      {
+        "text": "happy",
+        "lemma": "happy",
+        "pos": "ADJ",
+        "tag": "JJ",
+        "dep": "ccomp",
+        "head_text": "made",
+        "head_pos": "VERB",
+        "role": "C"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "pos": "PUNCT",
+        "tag": ".",
+        "dep": "punct",
+        "head_text": "made",
+        "head_pos": "VERB",
+        "role": ""
+      }
+    ]
+  },
+  {
+    "sentence": "We consider this matter important.",
+    "svoc_str": "We(S) consider(V) this(M) matter(S) important(C) .",
+    "tokens": [
+      {
+        "text": "We",
+        "lemma": "we",
+        "pos": "PRON",
+        "tag": "PRP",
+        "dep": "nsubj",
+        "head_text": "consider",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "consider",
+        "lemma": "consider",
+        "pos": "VERB",
+        "tag": "VBP",
+        "dep": "ROOT",
+        "head_text": "consider",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "this",
+        "lemma": "this",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "matter",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "matter",
+        "lemma": "matter",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "nsubj",
+        "head_text": "important",
+        "head_pos": "ADJ",
+        "role": "S"
+      },
+      {
+        "text": "important",
+        "lemma": "important",
+        "pos": "ADJ",
+        "tag": "JJ",
+        "dep": "ccomp",
+        "head_text": "consider",
+        "head_pos": "VERB",
+        "role": "C"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "pos": "PUNCT",
+        "tag": ".",
+        "dep": "punct",
+        "head_text": "consider",
+        "head_pos": "VERB",
+        "role": ""
+      }
+    ]
+  },
+  {
+    "sentence": "He gave me a beautiful present.",
+    "svoc_str": "He(S) gave(V) me(O) a(M) beautiful(M) present(O) .",
+    "tokens": [
+      {
+        "text": "He",
+        "lemma": "he",
+        "pos": "PRON",
+        "tag": "PRP",
+        "dep": "nsubj",
+        "head_text": "gave",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "gave",
+        "lemma": "give",
+        "pos": "VERB",
+        "tag": "VBD",
+        "dep": "ROOT",
+        "head_text": "gave",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "me",
+        "lemma": "I",
+        "pos": "PRON",
+        "tag": "PRP",
+        "dep": "dative",
+        "head_text": "gave",
+        "head_pos": "VERB",
+        "role": "O"
+      },
+      {
+        "text": "a",
+        "lemma": "a",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "present",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "beautiful",
+        "lemma": "beautiful",
+        "pos": "ADJ",
+        "tag": "JJ",
+        "dep": "amod",
+        "head_text": "present",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "present",
+        "lemma": "present",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "dobj",
+        "head_text": "gave",
+        "head_pos": "VERB",
+        "role": "O"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "pos": "PUNCT",
+        "tag": ".",
+        "dep": "punct",
+        "head_text": "gave",
+        "head_pos": "VERB",
+        "role": ""
+      }
+    ]
+  },
+  {
+    "sentence": "She taught the children English.",
+    "svoc_str": "She(S) taught(V) the(M) children(O) English(O) .",
+    "tokens": [
+      {
+        "text": "She",
+        "lemma": "she",
+        "pos": "PRON",
+        "tag": "PRP",
+        "dep": "nsubj",
+        "head_text": "taught",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "taught",
+        "lemma": "teach",
+        "pos": "VERB",
+        "tag": "VBD",
+        "dep": "ROOT",
+        "head_text": "taught",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "the",
+        "lemma": "the",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "children",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "children",
+        "lemma": "child",
+        "pos": "NOUN",
+        "tag": "NNS",
+        "dep": "dobj",
+        "head_text": "taught",
+        "head_pos": "VERB",
+        "role": "O"
+      },
+      {
+        "text": "English",
+        "lemma": "English",
+        "pos": "PROPN",
+        "tag": "NNP",
+        "dep": "dobj",
+        "head_text": "taught",
+        "head_pos": "VERB",
+        "role": "O"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "pos": "PUNCT",
+        "tag": ".",
+        "dep": "punct",
+        "head_text": "taught",
+        "head_pos": "VERB",
+        "role": ""
+      }
+    ]
+  },
+  {
+    "sentence": "What he said is true.",
+    "svoc_str": "What(O) he(S) said(S) is(V) true(C) .",
+    "tokens": [
+      {
+        "text": "What",
+        "lemma": "what",
+        "pos": "PRON",
+        "tag": "WP",
+        "dep": "dobj",
+        "head_text": "said",
+        "head_pos": "VERB",
+        "role": "O"
+      },
+      {
+        "text": "he",
+        "lemma": "he",
+        "pos": "PRON",
+        "tag": "PRP",
+        "dep": "nsubj",
+        "head_text": "said",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "said",
+        "lemma": "say",
+        "pos": "VERB",
+        "tag": "VBD",
+        "dep": "csubj",
+        "head_text": "is",
+        "head_pos": "AUX",
+        "role": "S"
+      },
+      {
+        "text": "is",
+        "lemma": "be",
+        "pos": "AUX",
+        "tag": "VBZ",
+        "dep": "ROOT",
+        "head_text": "is",
+        "head_pos": "AUX",
+        "role": "V"
+      },
+      {
+        "text": "true",
+        "lemma": "true",
+        "pos": "ADJ",
+        "tag": "JJ",
+        "dep": "acomp",
+        "head_text": "is",
+        "head_pos": "AUX",
+        "role": "C"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "pos": "PUNCT",
+        "tag": ".",
+        "dep": "punct",
+        "head_text": "is",
+        "head_pos": "AUX",
+        "role": ""
+      }
+    ]
+  },
+  {
+    "sentence": "I don't know whether he will come or not.",
+    "svoc_str": "I(S) do(V) n't know(V) whether(M) he(S) will(V) come(V) or not .",
+    "tokens": [
+      {
+        "text": "I",
+        "lemma": "I",
+        "pos": "PRON",
+        "tag": "PRP",
+        "dep": "nsubj",
+        "head_text": "know",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "do",
+        "lemma": "do",
+        "pos": "AUX",
+        "tag": "VBP",
+        "dep": "aux",
+        "head_text": "know",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "n't",
+        "lemma": "not",
+        "pos": "PART",
+        "tag": "RB",
+        "dep": "neg",
+        "head_text": "know",
+        "head_pos": "VERB",
+        "role": ""
+      },
+      {
+        "text": "know",
+        "lemma": "know",
+        "pos": "VERB",
+        "tag": "VB",
+        "dep": "ROOT",
+        "head_text": "know",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "whether",
+        "lemma": "whether",
+        "pos": "SCONJ",
+        "tag": "IN",
+        "dep": "mark",
+        "head_text": "come",
+        "head_pos": "VERB",
+        "role": "M"
+      },
+      {
+        "text": "he",
+        "lemma": "he",
+        "pos": "PRON",
+        "tag": "PRP",
+        "dep": "nsubj",
+        "head_text": "come",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "will",
+        "lemma": "will",
+        "pos": "AUX",
+        "tag": "MD",
+        "dep": "aux",
+        "head_text": "come",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "come",
+        "lemma": "come",
+        "pos": "VERB",
+        "tag": "VB",
+        "dep": "ccomp",
+        "head_text": "know",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "or",
+        "lemma": "or",
+        "pos": "CCONJ",
+        "tag": "CC",
+        "dep": "cc",
+        "head_text": "come",
+        "head_pos": "VERB",
+        "role": ""
+      },
+      {
+        "text": "not",
+        "lemma": "not",
+        "pos": "PART",
+        "tag": "RB",
+        "dep": "conj",
+        "head_text": "come",
+        "head_pos": "VERB",
+        "role": ""
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "pos": "PUNCT",
+        "tag": ".",
+        "dep": "punct",
+        "head_text": "know",
+        "head_pos": "VERB",
+        "role": ""
+      }
+    ]
+  },
+  {
+    "sentence": "The problem is that we don't have enough money.",
+    "svoc_str": "The(M) problem(S) is(V) that(M) we(S) do(V) n't have(V) enough(M) money(O) .",
+    "tokens": [
+      {
+        "text": "The",
+        "lemma": "the",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "problem",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "problem",
+        "lemma": "problem",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "nsubj",
+        "head_text": "is",
+        "head_pos": "AUX",
+        "role": "S"
+      },
+      {
+        "text": "is",
+        "lemma": "be",
+        "pos": "AUX",
+        "tag": "VBZ",
+        "dep": "ROOT",
+        "head_text": "is",
+        "head_pos": "AUX",
+        "role": "V"
+      },
+      {
+        "text": "that",
+        "lemma": "that",
+        "pos": "SCONJ",
+        "tag": "IN",
+        "dep": "mark",
+        "head_text": "have",
+        "head_pos": "VERB",
+        "role": "M"
+      },
+      {
+        "text": "we",
+        "lemma": "we",
+        "pos": "PRON",
+        "tag": "PRP",
+        "dep": "nsubj",
+        "head_text": "have",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "do",
+        "lemma": "do",
+        "pos": "AUX",
+        "tag": "VBP",
+        "dep": "aux",
+        "head_text": "have",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "n't",
+        "lemma": "not",
+        "pos": "PART",
+        "tag": "RB",
+        "dep": "neg",
+        "head_text": "have",
+        "head_pos": "VERB",
+        "role": ""
+      },
+      {
+        "text": "have",
+        "lemma": "have",
+        "pos": "VERB",
+        "tag": "VB",
+        "dep": "ccomp",
+        "head_text": "is",
+        "head_pos": "AUX",
+        "role": "V"
+      },
+      {
+        "text": "enough",
+        "lemma": "enough",
+        "pos": "ADJ",
+        "tag": "JJ",
+        "dep": "amod",
+        "head_text": "money",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "money",
+        "lemma": "money",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "dobj",
+        "head_text": "have",
+        "head_pos": "VERB",
+        "role": "O"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "pos": "PUNCT",
+        "tag": ".",
+        "dep": "punct",
+        "head_text": "is",
+        "head_pos": "AUX",
+        "role": ""
+      }
+    ]
+  },
+  {
+    "sentence": "Despite the fact that the company had been struggling for years, the new CEO, who had previously turned around several failing businesses, managed to increase profits by implementing a series of drastic cost-cutting measures, which were initially unpopular but ultimately successful.",
+    "svoc_str": "Despite(M) the(M) fact(O) that(M) the(M) company(S) had(V) been(V) struggling(V) for(M) years(O) , the(M) new(M) CEO(S) , who(S) had(V) previously(M) turned(V) around several(M) failing(V) businesses(O) , managed(V) to increase(V) profits(O) by(M) implementing(V) a(M) series(O) of(M) drastic(M) cost(M) - cutting(V) measures(O) , which(S) were(V) initially(M) unpopular(C) but ultimately(M) successful .",
+    "tokens": [
+      {
+        "text": "Despite",
+        "lemma": "despite",
+        "pos": "SCONJ",
+        "tag": "IN",
+        "dep": "prep",
+        "head_text": "managed",
+        "head_pos": "VERB",
+        "role": "M"
+      },
+      {
+        "text": "the",
+        "lemma": "the",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "fact",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "fact",
+        "lemma": "fact",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "pobj",
+        "head_text": "Despite",
+        "head_pos": "SCONJ",
+        "role": "O"
+      },
+      {
+        "text": "that",
+        "lemma": "that",
+        "pos": "SCONJ",
+        "tag": "IN",
+        "dep": "mark",
+        "head_text": "struggling",
+        "head_pos": "VERB",
+        "role": "M"
+      },
+      {
+        "text": "the",
+        "lemma": "the",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "company",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "company",
+        "lemma": "company",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "nsubj",
+        "head_text": "struggling",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "had",
+        "lemma": "have",
+        "pos": "AUX",
+        "tag": "VBD",
+        "dep": "aux",
+        "head_text": "struggling",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "been",
+        "lemma": "be",
+        "pos": "AUX",
+        "tag": "VBN",
+        "dep": "aux",
+        "head_text": "struggling",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "struggling",
+        "lemma": "struggle",
+        "pos": "VERB",
+        "tag": "VBG",
+        "dep": "acl",
+        "head_text": "fact",
+        "head_pos": "NOUN",
+        "role": "V"
+      },
+      {
+        "text": "for",
+        "lemma": "for",
+        "pos": "ADP",
+        "tag": "IN",
+        "dep": "prep",
+        "head_text": "struggling",
+        "head_pos": "VERB",
+        "role": "M"
+      },
+      {
+        "text": "years",
+        "lemma": "year",
+        "pos": "NOUN",
+        "tag": "NNS",
+        "dep": "pobj",
+        "head_text": "for",
+        "head_pos": "ADP",
+        "role": "O"
+      },
+      {
+        "text": ",",
+        "lemma": ",",
+        "pos": "PUNCT",
+        "tag": ",",
+        "dep": "punct",
+        "head_text": "managed",
+        "head_pos": "VERB",
+        "role": ""
+      },
+      {
+        "text": "the",
+        "lemma": "the",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "CEO",
+        "head_pos": "PROPN",
+        "role": "M"
+      },
+      {
+        "text": "new",
+        "lemma": "new",
+        "pos": "ADJ",
+        "tag": "JJ",
+        "dep": "amod",
+        "head_text": "CEO",
+        "head_pos": "PROPN",
+        "role": "M"
+      },
+      {
+        "text": "CEO",
+        "lemma": "CEO",
+        "pos": "PROPN",
+        "tag": "NNP",
+        "dep": "nsubj",
+        "head_text": "managed",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": ",",
+        "lemma": ",",
+        "pos": "PUNCT",
+        "tag": ",",
+        "dep": "punct",
+        "head_text": "CEO",
+        "head_pos": "PROPN",
+        "role": ""
+      },
+      {
+        "text": "who",
+        "lemma": "who",
+        "pos": "PRON",
+        "tag": "WP",
+        "dep": "nsubj",
+        "head_text": "turned",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "had",
+        "lemma": "have",
+        "pos": "AUX",
+        "tag": "VBD",
+        "dep": "aux",
+        "head_text": "turned",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "previously",
+        "lemma": "previously",
+        "pos": "ADV",
+        "tag": "RB",
+        "dep": "advmod",
+        "head_text": "turned",
+        "head_pos": "VERB",
+        "role": "M"
+      },
+      {
+        "text": "turned",
+        "lemma": "turn",
+        "pos": "VERB",
+        "tag": "VBN",
+        "dep": "relcl",
+        "head_text": "CEO",
+        "head_pos": "PROPN",
+        "role": "V"
+      },
+      {
+        "text": "around",
+        "lemma": "around",
+        "pos": "ADP",
+        "tag": "RP",
+        "dep": "prt",
+        "head_text": "turned",
+        "head_pos": "VERB",
+        "role": ""
+      },
+      {
+        "text": "several",
+        "lemma": "several",
+        "pos": "ADJ",
+        "tag": "JJ",
+        "dep": "amod",
+        "head_text": "businesses",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "failing",
+        "lemma": "fail",
+        "pos": "VERB",
+        "tag": "VBG",
+        "dep": "amod",
+        "head_text": "businesses",
+        "head_pos": "NOUN",
+        "role": "V"
+      },
+      {
+        "text": "businesses",
+        "lemma": "business",
+        "pos": "NOUN",
+        "tag": "NNS",
+        "dep": "dobj",
+        "head_text": "turned",
+        "head_pos": "VERB",
+        "role": "O"
+      },
+      {
+        "text": ",",
+        "lemma": ",",
+        "pos": "PUNCT",
+        "tag": ",",
+        "dep": "punct",
+        "head_text": "CEO",
+        "head_pos": "PROPN",
+        "role": ""
+      },
+      {
+        "text": "managed",
+        "lemma": "manage",
+        "pos": "VERB",
+        "tag": "VBD",
+        "dep": "ROOT",
+        "head_text": "managed",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "to",
+        "lemma": "to",
+        "pos": "PART",
+        "tag": "TO",
+        "dep": "aux",
+        "head_text": "increase",
+        "head_pos": "VERB",
+        "role": ""
+      },
+      {
+        "text": "increase",
+        "lemma": "increase",
+        "pos": "VERB",
+        "tag": "VB",
+        "dep": "xcomp",
+        "head_text": "managed",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "profits",
+        "lemma": "profit",
+        "pos": "NOUN",
+        "tag": "NNS",
+        "dep": "dobj",
+        "head_text": "increase",
+        "head_pos": "VERB",
+        "role": "O"
+      },
+      {
+        "text": "by",
+        "lemma": "by",
+        "pos": "ADP",
+        "tag": "IN",
+        "dep": "prep",
+        "head_text": "increase",
+        "head_pos": "VERB",
+        "role": "M"
+      },
+      {
+        "text": "implementing",
+        "lemma": "implement",
+        "pos": "VERB",
+        "tag": "VBG",
+        "dep": "pcomp",
+        "head_text": "by",
+        "head_pos": "ADP",
+        "role": "V"
+      },
+      {
+        "text": "a",
+        "lemma": "a",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "series",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "series",
+        "lemma": "series",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "dobj",
+        "head_text": "implementing",
+        "head_pos": "VERB",
+        "role": "O"
+      },
+      {
+        "text": "of",
+        "lemma": "of",
+        "pos": "ADP",
+        "tag": "IN",
+        "dep": "prep",
+        "head_text": "series",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "drastic",
+        "lemma": "drastic",
+        "pos": "ADJ",
+        "tag": "JJ",
+        "dep": "amod",
+        "head_text": "measures",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "cost",
+        "lemma": "cost",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "npadvmod",
+        "head_text": "cutting",
+        "head_pos": "VERB",
+        "role": "M"
+      },
+      {
+        "text": "-",
+        "lemma": "-",
+        "pos": "PUNCT",
+        "tag": "HYPH",
+        "dep": "punct",
+        "head_text": "cutting",
+        "head_pos": "VERB",
+        "role": ""
+      },
+      {
+        "text": "cutting",
+        "lemma": "cut",
+        "pos": "VERB",
+        "tag": "VBG",
+        "dep": "amod",
+        "head_text": "measures",
+        "head_pos": "NOUN",
+        "role": "V"
+      },
+      {
+        "text": "measures",
+        "lemma": "measure",
+        "pos": "NOUN",
+        "tag": "NNS",
+        "dep": "pobj",
+        "head_text": "of",
+        "head_pos": "ADP",
+        "role": "O"
+      },
+      {
+        "text": ",",
+        "lemma": ",",
+        "pos": "PUNCT",
+        "tag": ",",
+        "dep": "punct",
+        "head_text": "measures",
+        "head_pos": "NOUN",
+        "role": ""
+      },
+      {
+        "text": "which",
+        "lemma": "which",
+        "pos": "PRON",
+        "tag": "WDT",
+        "dep": "nsubj",
+        "head_text": "were",
+        "head_pos": "AUX",
+        "role": "S"
+      },
+      {
+        "text": "were",
+        "lemma": "be",
+        "pos": "AUX",
+        "tag": "VBD",
+        "dep": "relcl",
+        "head_text": "measures",
+        "head_pos": "NOUN",
+        "role": "V"
+      },
+      {
+        "text": "initially",
+        "lemma": "initially",
+        "pos": "ADV",
+        "tag": "RB",
+        "dep": "advmod",
+        "head_text": "were",
+        "head_pos": "AUX",
+        "role": "M"
+      },
+      {
+        "text": "unpopular",
+        "lemma": "unpopular",
+        "pos": "ADJ",
+        "tag": "JJ",
+        "dep": "acomp",
+        "head_text": "were",
+        "head_pos": "AUX",
+        "role": "C"
+      },
+      {
+        "text": "but",
+        "lemma": "but",
+        "pos": "CCONJ",
+        "tag": "CC",
+        "dep": "cc",
+        "head_text": "unpopular",
+        "head_pos": "ADJ",
+        "role": ""
+      },
+      {
+        "text": "ultimately",
+        "lemma": "ultimately",
+        "pos": "ADV",
+        "tag": "RB",
+        "dep": "advmod",
+        "head_text": "successful",
+        "head_pos": "ADJ",
+        "role": "M"
+      },
+      {
+        "text": "successful",
+        "lemma": "successful",
+        "pos": "ADJ",
+        "tag": "JJ",
+        "dep": "conj",
+        "head_text": "unpopular",
+        "head_pos": "ADJ",
+        "role": ""
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "pos": "PUNCT",
+        "tag": ".",
+        "dep": "punct",
+        "head_text": "managed",
+        "head_pos": "VERB",
+        "role": ""
+      }
+    ]
+  },
+  {
+    "sentence": "The theory of relativity, proposed by Albert Einstein in the early 20th century, completely changed our understanding of space and time, leading to numerous scientific advancements.",
+    "svoc_str": "The(M) theory(S) of(M) relativity(O) , proposed(V) by Albert(C) Einstein(O) in(M) the(M) early(M) 20th(M) century(O) , completely(M) changed(V) our(M) understanding(O) of(M) space(O) and time , leading(V) to(M) numerous(M) scientific(M) advancements(O) .",
+    "tokens": [
+      {
+        "text": "The",
+        "lemma": "the",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "theory",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "theory",
+        "lemma": "theory",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "nsubj",
+        "head_text": "changed",
+        "head_pos": "VERB",
+        "role": "S"
+      },
+      {
+        "text": "of",
+        "lemma": "of",
+        "pos": "ADP",
+        "tag": "IN",
+        "dep": "prep",
+        "head_text": "theory",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "relativity",
+        "lemma": "relativity",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "pobj",
+        "head_text": "of",
+        "head_pos": "ADP",
+        "role": "O"
+      },
+      {
+        "text": ",",
+        "lemma": ",",
+        "pos": "PUNCT",
+        "tag": ",",
+        "dep": "punct",
+        "head_text": "theory",
+        "head_pos": "NOUN",
+        "role": ""
+      },
+      {
+        "text": "proposed",
+        "lemma": "propose",
+        "pos": "VERB",
+        "tag": "VBN",
+        "dep": "acl",
+        "head_text": "theory",
+        "head_pos": "NOUN",
+        "role": "V"
+      },
+      {
+        "text": "by",
+        "lemma": "by",
+        "pos": "ADP",
+        "tag": "IN",
+        "dep": "agent",
+        "head_text": "proposed",
+        "head_pos": "VERB",
+        "role": ""
+      },
+      {
+        "text": "Albert",
+        "lemma": "Albert",
+        "pos": "PROPN",
+        "tag": "NNP",
+        "dep": "compound",
+        "head_text": "Einstein",
+        "head_pos": "PROPN",
+        "role": "C"
+      },
+      {
+        "text": "Einstein",
+        "lemma": "Einstein",
+        "pos": "PROPN",
+        "tag": "NNP",
+        "dep": "pobj",
+        "head_text": "by",
+        "head_pos": "ADP",
+        "role": "O"
+      },
+      {
+        "text": "in",
+        "lemma": "in",
+        "pos": "ADP",
+        "tag": "IN",
+        "dep": "prep",
+        "head_text": "proposed",
+        "head_pos": "VERB",
+        "role": "M"
+      },
+      {
+        "text": "the",
+        "lemma": "the",
+        "pos": "DET",
+        "tag": "DT",
+        "dep": "det",
+        "head_text": "century",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "early",
+        "lemma": "early",
+        "pos": "ADJ",
+        "tag": "JJ",
+        "dep": "amod",
+        "head_text": "century",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "20th",
+        "lemma": "20th",
+        "pos": "ADJ",
+        "tag": "JJ",
+        "dep": "amod",
+        "head_text": "century",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "century",
+        "lemma": "century",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "pobj",
+        "head_text": "in",
+        "head_pos": "ADP",
+        "role": "O"
+      },
+      {
+        "text": ",",
+        "lemma": ",",
+        "pos": "PUNCT",
+        "tag": ",",
+        "dep": "punct",
+        "head_text": "theory",
+        "head_pos": "NOUN",
+        "role": ""
+      },
+      {
+        "text": "completely",
+        "lemma": "completely",
+        "pos": "ADV",
+        "tag": "RB",
+        "dep": "advmod",
+        "head_text": "changed",
+        "head_pos": "VERB",
+        "role": "M"
+      },
+      {
+        "text": "changed",
+        "lemma": "change",
+        "pos": "VERB",
+        "tag": "VBD",
+        "dep": "ROOT",
+        "head_text": "changed",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "our",
+        "lemma": "our",
+        "pos": "PRON",
+        "tag": "PRP$",
+        "dep": "poss",
+        "head_text": "understanding",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "understanding",
+        "lemma": "understanding",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "dobj",
+        "head_text": "changed",
+        "head_pos": "VERB",
+        "role": "O"
+      },
+      {
+        "text": "of",
+        "lemma": "of",
+        "pos": "ADP",
+        "tag": "IN",
+        "dep": "prep",
+        "head_text": "understanding",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "space",
+        "lemma": "space",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "pobj",
+        "head_text": "of",
+        "head_pos": "ADP",
+        "role": "O"
+      },
+      {
+        "text": "and",
+        "lemma": "and",
+        "pos": "CCONJ",
+        "tag": "CC",
+        "dep": "cc",
+        "head_text": "space",
+        "head_pos": "NOUN",
+        "role": ""
+      },
+      {
+        "text": "time",
+        "lemma": "time",
+        "pos": "NOUN",
+        "tag": "NN",
+        "dep": "conj",
+        "head_text": "space",
+        "head_pos": "NOUN",
+        "role": ""
+      },
+      {
+        "text": ",",
+        "lemma": ",",
+        "pos": "PUNCT",
+        "tag": ",",
+        "dep": "punct",
+        "head_text": "changed",
+        "head_pos": "VERB",
+        "role": ""
+      },
+      {
+        "text": "leading",
+        "lemma": "lead",
+        "pos": "VERB",
+        "tag": "VBG",
+        "dep": "advcl",
+        "head_text": "changed",
+        "head_pos": "VERB",
+        "role": "V"
+      },
+      {
+        "text": "to",
+        "lemma": "to",
+        "pos": "ADP",
+        "tag": "IN",
+        "dep": "prep",
+        "head_text": "leading",
+        "head_pos": "VERB",
+        "role": "M"
+      },
+      {
+        "text": "numerous",
+        "lemma": "numerous",
+        "pos": "ADJ",
+        "tag": "JJ",
+        "dep": "amod",
+        "head_text": "advancements",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "scientific",
+        "lemma": "scientific",
+        "pos": "ADJ",
+        "tag": "JJ",
+        "dep": "amod",
+        "head_text": "advancements",
+        "head_pos": "NOUN",
+        "role": "M"
+      },
+      {
+        "text": "advancements",
+        "lemma": "advancement",
+        "pos": "NOUN",
+        "tag": "NNS",
+        "dep": "pobj",
+        "head_text": "to",
+        "head_pos": "ADP",
+        "role": "O"
+      },
+      {
+        "text": ".",
+        "lemma": ".",
+        "pos": "PUNCT",
+        "tag": ".",
+        "dep": "punct",
+        "head_text": "changed",
+        "head_pos": "VERB",
+        "role": ""
+      }
+    ]
+  }
+]

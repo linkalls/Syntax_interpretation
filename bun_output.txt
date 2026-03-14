@@ -1,0 +1,20 @@
+$ expo start --web --clear
+Starting project at /app
+React Compiler enabled
+Starting Metro Bundler
+warning: Bundler cache is empty, rebuilding (this may take a minute)
+Waiting on http://localhost:8081
+Logs for your project will appear below.
+Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web node_modules/expo-router/entry.js ▓▓▓▓░░░░░░░░░░░░ 27.4% ( 99/189)
+λ node_modules/expo-router/node/render.js ▓▓▓▓░░░░░░░░░░░░ 31.1% (210/384)
+Web node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓░░░░░░░░ 54.6% (311/421)
+λ node_modules/expo-router/node/render.js ▓▓▓▓▓▓▓▓▓▓▓▓▓░░░ 83.4% (496/543)
+Web Bundled 10476ms node_modules/expo-router/entry.js (742 modules)
+λ Bundled 10502ms node_modules/expo-router/node/render.js (708 modules)
+Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+λ Bundled 25ms node_modules/expo-router/node/render.js (1 module)
+Web Bundled 203ms node_modules/expo-router/entry.js (1 module)
+Web node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓░░░░ 78.9% (540/608)
+Web Bundled 4945ms node_modules/expo-router/entry.js (743 modules)
+ LOG  [web] Logs will appear in the browser console
